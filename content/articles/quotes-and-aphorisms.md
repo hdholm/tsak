@@ -55,6 +55,10 @@ somewhere convenient. You can read along. Where I could, I have noted a source.
 - "Don't hit at all if it is honorably possible to avoid hitting; but never
   hit softly"---Theodore Roosevelt, [Theodore Roosevelt: an Autobiography
   (1913)](https://kwize.com/quote/3485)
+- "You can't save others from themselves because those who make a perpetual
+  muddle of their lives don't appreciate your interfering with the drama they've
+  created. They want your poor-sweet-baby sympathy, but they don't want to
+  change." - Sue Grafton, *T is for Trespass*
 - "Occasionally he stumbled over the truth, but hastily picked himself up and
   hurried on as if nothing had happened."---[Winston Churchill](https://quoteinvestigator.com/2012/05/26/stumble-over-truth/)
 - “If you board the wrong train, it is no use running along the corridor in
