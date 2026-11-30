@@ -186,3 +186,25 @@ SHELL = /bin/bash
 That runs the script at 47 minutes past the hour, every three hours. The odd
 minute avoids hitting upstream mirrors at the top of the hour.  Depending on
 your needs, running it once a day or less may be appropriate.
+
+## Using the mirror
+
+[As of Fedora 45](https://discussion.fedoraproject.org/t/f45-change-proposal-relocate-rpm-repo-configs-to-usr-selfcontained/188916),
+the default repositories are defined in `/usr/share/dnf5/repos.d/` and are no
+longer in `/etc`.  Rather than modifying the default repository configurations
+directly it is better to use
+[`config-manager`](https://dnf5.readthedocs.io/en/latest/dnf5_plugins/config-manager.8.html)
+to change the location of the repositories.  Assuming the
+repositories used are as in the example above, the following should be
+run on each system that is intended to use the mirror.
+```sh                                                                           
+sudo dnf config-manager setopt updates.baseurl='https://dl.example.com/$basearch/$releasever/updates/'
+sudo dnf config-manager setopt updates.metalink=                                
+sudo dnf config-manager setopt fedora.baseurl='https://dl.example.com/$basearch/$releasever/fedora/'
+sudo dnf config-manager setopt fedora.metalink=                                 
+sudo dnf config-manager setopt fedora-cisco-openh264.baseurl='https://dl.example.com/$basearch/$releasever/fedora-cisco-openh264/'
+sudo dnf config-manager setopt fedora-cisco-openh264.metalink=                  
+sudo dnf config-manager setopt google-chrome.baseurl='https://dl.example.com/$basearch/$releasever/google-chrome/'
+sudo dnf config-manager setopt google-chrome.metalink= 
+```                                                                             
+
