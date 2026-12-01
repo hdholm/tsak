@@ -87,13 +87,14 @@ BreadSched keeps the benefit separate from the ledger balance.
 
 ## Current State
 
-BreadSched is about 117,000 lines of Python, about 8,700 lines of JavaScript,
-and about 81,000 lines of tests (over 3,000 test functions). It is now in
-"beta" and should be generally useable. I use it routinely (in parallel with
-GNUcash for the moment, but I anticipate fully changing over soon.
-It is still new, so keep independent backups and read each release's
-notes. A book written by one release opens in later ones, and the
-changelog will say when an older book needs an intermediate release first.
+BreadSched is now about 117,000 lines of Python, about 8,700 lines of JavaScript,
+and roughly 81,000 lines of tests (over 3,000 test functions). It is now in
+"beta" and should be generally useful. I use it routinely, in parallel with
+GNUcash for the moment. I expect soon I won't feel the need for GNUcash as
+a fallback. BreadSched is still new, so it's important to keep independent
+backups and read each release's notes. A book written by one release should
+open in later ones, and the changelog will say when an older book needs an
+intermediate release first.
 
 Releases are published on the [GitHub repo](https://github.com/hdholm/BreadSched/)
 as a Python wheel and source archive, a per-user Windows installer, a Linux
