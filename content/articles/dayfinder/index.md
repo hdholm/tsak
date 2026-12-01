@@ -1,6 +1,5 @@
 +++
 date = '2026-11-30T20:20:00-05:00'
-draft = true
 title = 'Dayfinder: Picking a Day of the Week for a Group'
 description = 'A deliberately simple Python CGI script and SQLite database that lets a small group vote on which days of the week work. Stand it up, use it for a few days, delete it.'
 categories = ['tech']

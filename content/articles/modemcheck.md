@@ -1,6 +1,5 @@
 +++
 date = '2026-11-30T20:30:00-05:00'
-draft = true
 title = 'ModemCheck: Scraping a Cable Modem, and Why I Stopped'
 description = 'A small Python tool that watched a Netgear cable modem for signal and error trends, now abandoned, and what the way it was built is still good for.'
 categories = ['tech']
