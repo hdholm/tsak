@@ -36,6 +36,8 @@ Optional front matter for policy articles:
   words) get automatically.
 - Figures: `![alt text](image.svg "Caption")` renders as `<figure>` with the
   title as its `<figcaption>`.
+- `{{< staticfig framed="true" ... >}}` draws the figure in a bordered panel, which
+  keeps screenshots from blending into the text.
 
 ## Link checking
 

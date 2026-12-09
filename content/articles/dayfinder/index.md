@@ -30,7 +30,7 @@ password. The password is there so that nobody votes twice and so that you can
 come back later to change your answer. When you first arrive, the page offers
 exactly two buttons, Login and Create User.
 
-{{< staticfig src="images/dayfinder-login.webp" title="The page when you first arrive. Create User is how a new person starts." alt="The Dayfinder login page with a nickname field, a password field, and Login and Create User buttons" >}}
+{{< staticfig framed="true" src="images/dayfinder-login.webp" title="The page when you first arrive. Create User is how a new person starts." alt="The Dayfinder login page with a nickname field, a password field, and Login and Create User buttons" >}}
 
 Once you are in, the page shows a bar for each day of the week, divided into
 green for "Good", yellow for "Possible", and red for "Can't", with the counts
@@ -39,7 +39,7 @@ no red is the day to meet. Below it are your own choices for each day, and a
 list of who has voted. The only buttons for the account at that point are
 Change Password and Log Out / Switch User.
 
-{{< staticfig src="images/dayfinder-vote.webp" title="After logging in. Here five people have voted, and Wednesday is the obvious winner." alt="The Dayfinder voting page with a stacked bar chart per weekday, radio buttons for the signed-in person, and a list of who has voted" >}}
+{{< staticfig framed="true" src="images/dayfinder-vote.webp" title="After logging in. Here five people have voted, and Wednesday is the obvious winner." alt="The Dayfinder voting page with a stacked bar chart per weekday, radio buttons for the signed-in person, and a list of who has voted" >}}
 
 There are no dates, no time slots, no e-mail and no mailing list. Anything more
 elaborate is better handled by one of the many scheduling tools that exist.
@@ -51,9 +51,7 @@ You need a web server that can run CGI scripts, a reasonably recent Python 3
 and a directory the server's user can write to.
 
 1. Get `dayfinder.py` from the
-   [Dayfinder repository](https://github.com/hdholm/dayfinder), or
-   [download `dayfinder.py.txt`](dayfinder.py.txt) from here, which is the same
-   file with a `.txt` added that you remove. Put the script
+   [Dayfinder repository](https://github.com/hdholm/dayfinder) and put the script
    wherever your web server runs CGI scripts. It has to be executable
    by the user the server runs it as. I used mode 700. Where a server runs
    scripts as their owner (suEXEC), ownership and permissions are checked, and a
