@@ -19,6 +19,10 @@ and no attempt to be anything more than a sign-up sheet that does
 the arithmetic. It is explicitly NOT a robust scheduling tool, just a
 quick-and-dirty sign-up sheet.
 
+The code lives in its own repository,
+[hdholm/dayfinder](https://github.com/hdholm/dayfinder), along with a README
+and a test suite. This article is the longer story.
+
 ## What it does
 
 Each person creates an account with a nickname (a first name is fine) and a
@@ -31,7 +35,7 @@ exactly two buttons, Login and Create User.
 Once you are in, the page shows a bar for each day of the week, divided into
 green for "Good", yellow for "Possible", and red for "Can't", with the counts
 beside it. The shape of the chart is the answer. A bar that is mostly green with
-no red is the day to meet. Next to it are your own choices for each day, and a
+no red is the day to meet. Below it are your own choices for each day, and a
 list of who has voted. The only buttons for the account at that point are
 Change Password and Log Out / Switch User.
 
@@ -46,8 +50,11 @@ You need a web server that can run CGI scripts, a reasonably recent Python 3
 (I tested on 3.11, and nothing the script imports has been removed from 3.13),
 and a directory the server's user can write to.
 
-1. [Download `dayfinder.py.txt`](dayfinder.py.txt), remove the `.txt`, and put
-   the script wherever your web server runs CGI scripts. It has to be executable
+1. Get `dayfinder.py` from the
+   [Dayfinder repository](https://github.com/hdholm/dayfinder), or
+   [download `dayfinder.py.txt`](dayfinder.py.txt) from here, which is the same
+   file with a `.txt` added that you remove. Put the script
+   wherever your web server runs CGI scripts. It has to be executable
    by the user the server runs it as. I used mode 700. Where a server runs
    scripts as their owner (suEXEC), ownership and permissions are checked, and a
    script writable by others is simply refused.
@@ -152,8 +159,9 @@ The whole thing is one script of about 400 lines, which does five things.
 2. **Handles a password change.** Type the new password twice.
 3. **Saves your votes.** Each day's choice is checked and saved.
 4. **Draws the page.** It prints the HTML directly, using
-   [Bootstrap](https://getbootstrap.com/) from a CDN so that I did not have to
-   write any CSS.
+   [Bootstrap](https://getbootstrap.com/) 6, which is still an alpha, from a CDN
+   so that I did not have to write any CSS. The script pins one exact version
+   and checks the file against a hash, so it can't change underneath you.
 5. **Gets out of the way.** There is no framework and no process left running
    between requests.
 
@@ -172,6 +180,14 @@ header that forbids inline `style` attributes, which rules out the usual trick
 of setting a percentage width on a Bootstrap progress bar. The SVG rectangles
 take their widths as ordinary attributes, so the policy has nothing to object
 to.
+
+I later moved the page from Bootstrap 5 to the Bootstrap 6 alpha, and it broke
+the bars at first. Bootstrap 6 renamed several of the color and alert classes,
+and its tables are no longer full width, which collapsed my SVG to nothing.
+There are also no responsive grid classes in the alpha, so the old three-column
+layout couldn't adapt to a phone. The page is now a single stacked column: the
+totals, then your own answers, then who has voted. That reads better on a phone
+anyway, which is probably where a lot of people will vote.
 
 ## Replacing the cgi module
 
@@ -238,3 +254,7 @@ up the script mechanics, logins, cookies, DB, etc. just to ask what day works.
 If you have a similar small problem, you now have a starting point. If it is
 for people beyond your own group, or has to last, You should probably start with
 a real framework, and not write login code at all.
+
+The script, its README, and its tests are on
+[GitHub](https://github.com/hdholm/dayfinder). Corrections and suggestions are
+welcome there.
