@@ -182,10 +182,11 @@ to.
 I later moved the page from Bootstrap 5 to the Bootstrap 6 alpha, and it broke
 the bars at first. Bootstrap 6 renamed several of the color and alert classes,
 and its tables are no longer full width, which collapsed my SVG to nothing.
-There are also no responsive grid classes in the alpha, so the old three-column
-layout couldn't adapt to a phone. The page is now a single stacked column: the
-totals, then your own answers, then who has voted. That reads better on a phone
-anyway, which is probably where a lot of people will vote.
+Its responsive classes are spelled differently too, with the breakpoint in front
+(`md:col` where Bootstrap 5 had `col-md`), so I took the chance to drop the old
+three-column layout. The page is now a single stacked column: the totals, then
+your own answers, then who has voted. That needs no breakpoint classes at all and
+reads better on a phone anyway, which is probably where a lot of people will vote.
 
 ## Replacing the cgi module
 
