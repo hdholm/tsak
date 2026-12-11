@@ -36,7 +36,7 @@ Google [announced](https://support.google.com/mail/answer/16604719) it was
 removing the POP fetching service. You can still forward mail to your Gmail
 account, but that has all the problems described above. That led me to write
 [gmailSender](https://github.com/hdholm/gmailSender), which uses the
-[Gmail API](https://developers.google.com/gmail/api/reference/rest/v1/users.messages/import)
+[Gmail API](https://developers.google.com/workspace/gmail/api/reference/rest/v1/users.messages/import)
 to insert mail directly into your account from a domain server. It is
 described in [Forwarding to Gmail via API]({{< relref "forwarding-to-gmail-via-api" >}}).
 It can be fairly involved to set up. I have tried to make the README clear, but

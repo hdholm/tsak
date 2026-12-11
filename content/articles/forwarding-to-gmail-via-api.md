@@ -17,7 +17,7 @@ Forwarding by SMTP is not a good substitute: forwarded messages commonly fail
 [DKIM](https://www.rfc-editor.org/info/rfc6376), and
 [DMARC](https://www.rfc-editor.org/info/rfc7489) checks, because the forwarding
 server is no longer an authorized sender for the original domain. (The
-[ARC](https://www.rfc-editor.org/rfc/rfc8617) protocol exists to soften this,
+[ARC](https://www.rfc-editor.org/info/rfc8617) protocol exists to soften this,
 but it depends on the receiving side trusting you.) So I turned to Gmail's API,
 and after a little more research than I wanted, I wrote a modest Python script.
 
