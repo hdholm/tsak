@@ -18,7 +18,7 @@ The workaround:
 
 1. Install `python3-keyring` and `python3-secretstorage`.
 2. Create `~/.config/python_keyring/keyringrc.cfg` to make the
-   [Secret Service](https://specifications.freedesktop.org/secret-service-spec/latest/)
+   [Secret Service](https://specifications.freedesktop.org/secret-service/latest/)
    backend (which GNOME Keyring implements) the default, as described in the
    keyring documentation on
    [configuring a backend](https://keyring.readthedocs.io/en/latest/#configuring).
