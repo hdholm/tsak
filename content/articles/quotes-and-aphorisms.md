@@ -98,7 +98,7 @@ somewhere convenient. You can read along. Where I could, I have noted a source.
   ourselves remorseless enough, for us to find our way back to
   simplicity and straightforwardness?”---Dietrich Bonhoeffer, [Letters
   and Papers from
-  Prison](https://www.goodreads.com/work/quotes/1153999)
+  Prison](https://www.goodreads.com/work/quotes/1153999-widerstand-und-ergebung-briefe-und-aufzeichnungen-aus-der-haft)
 - “Silence in the face of evil is itself evil: God will not hold us guiltless.\
   Not to speak is to speak.\
   Not to act is to act.”---Dietrich Bonhoeffer

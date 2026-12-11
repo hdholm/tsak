@@ -31,7 +31,7 @@ be possible to use your Gmail account as your primary interface to reading and
 [gmailSender](https://github.com/hdholm/gmailSender) reads email on standard
 input, either as a single message or in mbox format, and inserts it into a
 Gmail account using the
-[Gmail API](https://developers.google.com/gmail/api/reference/rest/v1/users.messages/import).
+[Gmail API](https://developers.google.com/workspace/gmail/api/reference/rest/v1/users.messages/import).
 This is mailbox delivery, not a way to send mail to arbitrary recipients. The
 destination account must grant OAuth access. A server for my own domain can
 receive a message and pass it to the script, which imports it into an Oauth
