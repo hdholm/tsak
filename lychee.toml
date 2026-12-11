@@ -22,10 +22,13 @@ exclude = [
   #  - nyccfb.info: TCP reset on lychee's TLS handshake while every curl variant
   #    gets 200, so it is the TLS/HTTP client, not headers or the User-Agent;
   #    lychee has no setting to change that
+  #  - https://www.aec.gov.au/voting/counting/senate_count.htm
+  #    gets 404, but reachable from a browser
   # Re-check by hand occasionally; drop an entry if lychee can reach it later.
   '^https://www\.ftc\.gov/',
   '^https://www\.reuters\.com/',
   '^https://www\.nyccfb\.info/',
+  '^https://www.aec.gov.au/',
   # canada.ca: "HTTP/2 protocol error" from lychee's client on every external run
   # (seen 2026-10-14 and 2026-10-19), the same client-side failure as nyccfb.info
   '^https://www\.canada\.ca/',
