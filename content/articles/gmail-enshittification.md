@@ -19,9 +19,9 @@ fetch mail periodically from a remote POP server and to "send as" a particular
 identity through a remote SMTP server. You could run a mail server for
 `your.example.com`, read what it received from your Gmail account, and reply
 from Gmail with the message originating from your domain's server, so
-[SPF](https://www.rfc-editor.org/info/rfc7208),
-[DKIM](https://www.rfc-editor.org/info/rfc6376), and
-[DMARC](https://www.rfc-editor.org/info/rfc7489) all worked correctly.
+[SPF](https://www.rfc-editor.org/info/rfc7208/),
+[DKIM](https://www.rfc-editor.org/info/rfc6376/), and
+[DMARC](https://www.rfc-editor.org/info/rfc7489/) all worked correctly.
 
 It was not perfect. "Periodically" meant the delay between a message arriving
 at your server and appearing in Gmail could be arbitrarily long, often 5 to 15
