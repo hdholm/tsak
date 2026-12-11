@@ -1,5 +1,5 @@
 +++
-date = '2026-12-11T12:15:00-05:00'
+date = '2026-12-11T14:55:00-05:00'
 title = 'Your Mind Plays Favorites: A Friendly Guide to Analytical Bias'
 description = 'Nine common biases that lead careful thinkers astray, with a real example and a practical habit for each.'
 categories = ['culture']
