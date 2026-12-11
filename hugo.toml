@@ -20,7 +20,7 @@ filename = 'sitemap.xml'
 
 [params]
 author = 'Howard Holm'
-author_url = 'https://hdholm.com/consultants/howard/'
+author_url = 'https://www.hdholm.com/consultants/howard/'
 description = 'Solutions to problems.'
 images = ['images/HowardComplains.webp']
 about = "I keep notes here about potential solutions to technical, political, and social problems — mostly as a reference for myself, but hopefully some use to others."
@@ -42,7 +42,7 @@ related_posts_number = 4
     weight = 35
   [[menus.main]]
     name = 'HD Holm'
-    url = 'https://hdholm.com/'
+    url = 'https://www.hdholm.com/'
     weight = 40
     [menus.main.params]
       rel = 'external'
