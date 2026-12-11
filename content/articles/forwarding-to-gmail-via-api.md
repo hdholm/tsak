@@ -13,9 +13,9 @@ it's *send-as* feature as well.  So while this tool will still work, it won't
 be possible to use your Gmail account as your primary interface to reading and
 *responding* to email at another domain.
 Forwarding by SMTP is not a good substitute: forwarded messages commonly fail
-[SPF](https://www.rfc-editor.org/rfc/rfc7208),
-[DKIM](https://www.rfc-editor.org/rfc/rfc6376), and
-[DMARC](https://www.rfc-editor.org/rfc/rfc7489) checks, because the forwarding
+[SPF](https://www.rfc-editor.org/info/rfc7208),
+[DKIM](https://www.rfc-editor.org/info/rfc6376), and
+[DMARC](https://www.rfc-editor.org/info/rfc7489) checks, because the forwarding
 server is no longer an authorized sender for the original domain. (The
 [ARC](https://www.rfc-editor.org/rfc/rfc8617) protocol exists to soften this,
 but it depends on the receiving side trusting you.) So I turned to Gmail's API,
