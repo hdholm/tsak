@@ -10,7 +10,7 @@ Fedora's GNOME desktop to keep [Gramps](https://gramps-project.org/blog/) and a
 [Gramps Web](https://www.grampsweb.org/) tree in sync, it helps to let the
 GNOME password manager remember the password. That is not entirely
 straightforward. You need the Python
-[keyring](https://keyring.readthedocs.io/) library to save the sync password,
+[keyring](https://keyring.readthedocs.io/en/latest/) library to save the sync password,
 but it defaults to the KWallet backend even when GNOME is the default desktop.
 This is tracked in [this bug](https://github.com/jaraco/keyring/issues/496).
 
