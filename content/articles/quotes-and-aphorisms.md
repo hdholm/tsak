@@ -69,7 +69,7 @@ somewhere convenient. You can read along. Where I could, I have noted a source.
   judge or condemn each other, don’t find fault with each other, but
   accept each other as you are, and forgive each other every day from
   the bottom of your hearts…”---Dietrich Bonhoeffer, [Letters and
-  Papers from Prison](https://www.goodreads.com/work/quotes/1153999)
+  Papers from Prison](https://www.goodreads.com/work/quotes/1153999-widerstand-und-ergebung-briefe-und-aufzeichnungen-aus-der-haft)
 - “Stupidity is a more dangerous enemy of the good than malice. One may
   protest against evil; it can be exposed and, if need be, prevented by
   use of force. Evil always carries within itself the germ of its own
@@ -86,7 +86,7 @@ somewhere convenient. You can read along. Where I could, I have noted a source.
   malicious one. Never again will we try to persuade the stupid person
   with reasons, for it is senseless and dangerous.”  ― Dietrich
   Bonhoeffer, [Letters and Papers from
-  Prison](https://www.goodreads.com/work/quotes/1153999)
+  Prison](https://www.goodreads.com/work/quotes/1153999-widerstand-und-ergebung-briefe-und-aufzeichnungen-aus-der-haft)
 - “We have been silent witnesses of evil deeds; we have been drenched
   by many storms; we have learnt the arts of equivocation and
   pretence; experience has made us suspicious of others and kept us
@@ -155,7 +155,7 @@ somewhere convenient. You can read along. Where I could, I have noted a source.
   Never seem to find the time  
   Plans that either come to naught  
   Or half a page of scribbled lines.---Pink Floyd, [*Time*](https://www.youtube.com/watch?v=mi8LoDMW09Q)
-- Be more heart, and less attack---NEEDTOBREATHE, [*More Heart, Less Attack*](https://m.youtube.com/watch?v=_KEPEI5hzOs&ra=m)
+- Be more heart, and less attack---NEEDTOBREATHE, [*More Heart, Less Attack*](https://www.youtube.com/watch?v=_KEPEI5hzOs&ra=m)
 - Did you exchange a walk on part in the war for a lead role in a cage---Pink
   Floyd [*Wish You Were Here*](https://www.youtube.com/watch?v=Yi8EjAHoIjM)
 
