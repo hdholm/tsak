@@ -10,10 +10,9 @@ noticing: we fool ourselves.
 
 Not because we're foolish. Because we're human. Your brain is a wonderful
 machine. It takes shortcuts so you can get through the day without weighing
-is what happens when the first piece of information you hear becomes  
-the reference point for everything after it, even when that first piece is every decision from scratch. Most of the time, those shortcuts serve you well.
+every decision from scratch. Most of the time, those shortcuts serve you well.
 
-However, when you *analyze* something even to quickly react to it, whether
+However, when you *analyze* something, or even jsut react to it quickly, whether
 it's a spreadsheet, a news story, a business decision, or an
 argument with your brother-in-law, those same shortcuts can lead you astray.
 Psychologists call these errors **biases**. Knowing their names won't make you
@@ -40,8 +39,8 @@ along.
 
 **What to do about it:** Before you conclude, ask yourself a question:
 *What would I expect to see if I were wrong?* Then go look for it. It's okay to
-find it. Changing your mind isn't losing. Specifically for news stories, I
-sometimes find [Ground New](https://ground.news/) useful, although it's not a
+find it. Changing your mind isn't losing. For news stories specifically, I
+sometimes find [Ground News](https://ground.news/) useful, although it's not a
 panacea.
 
 ## 2. Anchoring bias: the first number wins
@@ -141,7 +140,7 @@ That's not failure. That's uncertainty.
 **What to do about it:** Write your predictions down *before* you know the
 result, with your reasons. Later, compare. It's humbling. And humble is a very
 good place for an analyst to be. We don't want to believe it, but often what
-we remember isn't quite what happened. Our memories are stored in our brain,
+we remember isn't quite what happened. Our memories are stored in our brains,
 which combines past events, emotions, and new information to produce what we
 **know** happened.
 
