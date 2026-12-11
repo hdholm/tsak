@@ -158,18 +158,18 @@ difference apparent at the signing of the Constitution.
 | Comparison           | Founding-era states (1790) | Current states (2025) |
 | -------------------- | -------------------------- | --------------------- |
 | Least-populous state | Delaware                   | Wyoming               |
-| State population     | 59,094                     | 588,753               |
+| State population     | 59,093                     | 588,753               |
 | People per senator   | 29,547                     | 294,377               |
 | Most-populous state  | Virginia                   | California            |
-| State population     | 747,610                    | 39,355,309            |
-| People per senator   | 373,805                    | 19,677,655            |
+| State population     | 691,737                    | 39,355,309            |
+| People per senator   | 345,869                    | 19,677,655            |
 
-Sources: official 1790 census tables[^census1790] and Census Bureau
+Sources: 1790 census tables[^census1790] and Census Bureau
 2025 estimates[^census2025].
 
 That means Wyoming's average population per senator is about ten times
 Delaware's in 1790.  California's average population per senator is
-about 53 times Virginia's in 1790.  The national average rose from
+about 57 times Virginia's in 1790.  The national average rose from
 about 151,000 people per senator to 3.42 million, roughly 23 times as many.
 
 The key change is not simply that each senator represents more
@@ -353,7 +353,7 @@ still blocked.
 [^gerry]: Neely Tucker, Library of Congress, [Gerrymandering: The Origin Story](https://blogs.loc.gov/loc/2024/07/gerrymandering-the-origin-story/), July 18, 2024.
 [^maps]: World Mapper, [Cartograms of the 2024 Election Results](https://worldmapper.org/maps/us-presidential-election-2024-results/), These show a historical election, not present-day party support.
 [^population]: U.S. Census Bureau, [2020 Census Apportionment Results Delivered to the President](https://www.census.gov/newsroom/press-releases/2021/2020-census-apportionment-results.html), April 26, 2021. Comparison uses resident population: California 39,538,223; Wyoming 576,851.
-[^census1790]: U.S. Census Bureau. 1790 Census: Population of the United States. Historical census records and state population tables. https://www.census.gov/history/www/through_the_decades/overview/1790.html
+[^census1790]: Iowa Data Center Total Population for the U.S. and all States: 1790-2010. https://www.iowadatacenter.org/datatables/UnitedStates/usstpopulation17902010.pdf
 [^census2025]: U.S. Census Bureau. State Population Totals and Components of Change: 2020–2025. State population estimates. https://www.census.gov/data/tables/time-series/demo/popest/2020s-state-total.html
 [^geography]: Moon Duchin and Gabe Schoenbach, [Redistricting for Proportionality](https://arxiv.org/abs/2308.11529), research paper, 2023.
 [^uk]: UK Parliament, [Parliament and Crown](https://www.parliament.uk/about/how/role/relations-with-other-institutions/parliament-crown/); House of Commons Library, [Voting Systems in the UK](https://commonslibrary.parliament.uk/research-briefings/sn04458/).

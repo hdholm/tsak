@@ -10,7 +10,7 @@ menu:
 
 ## Who am I
 
-[I am by profession](https://hdholm.com/consultants/howard) a (mostly retired
+[I am by profession](https://www.hdholm.com/consultants/howard) a (mostly retired
 now) cybersecurity professional. I created this site mostly for myself. I
 sincerely hope that others can find some value in something here, but that's
 really secondary to this being a place where I can leave notes to myself.
