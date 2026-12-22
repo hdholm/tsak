@@ -1,5 +1,6 @@
 +++
 date = '2026-09-06T01:50:01-04:00'
+date = '2026-11-29T07:03:00-04:00'
 title = 'Local Fedora Mirror'                                      
 description = 'Building a lightweight local mirror of Fedora repositories with dnf reposync, createrepo_c and nginx.'
 categories = ['tech']
@@ -8,7 +9,7 @@ tags = ['software','Fedora']
 If you maintain more than a few Fedora systems, having each machine download
 the same updates through your internet connection can waste time and bandwidth.
 A local repository mirror lets you download those packages once to your network
-and reuse them. It can also serve any locally produced packages to your systems
+and reuse them. It can also serve any locally produced packages to your systems,
 although that is not implemented in the script below.
 
 ## Planning
@@ -39,7 +40,7 @@ Specifically:
 - It assumes the mirror server itself runs the most recent desired Fedora
   release. It does *not* currently mirror Rawhide or testing.
 - It keeps the release running on the server (assumed to be the current release
-  of Fedora) and the two previous releases.  Since Fedora only suppors the
+  of Fedora) and the two previous releases.  Since Fedora only supports the
   current release and the previous release with updates this should be
   sufficient for an update server.
 - With `--download-metadata`, reposync can retain upstream repository
@@ -82,7 +83,7 @@ the hostname your clients will use to reach the mirror.
 ```sh
 #! /bin/bash
 
-# release_number is to to VERSION_ID from /etc/os_release; uncomment this to set
+# release_number is set to VERSION_ID from /etc/os-release; uncomment this to set
 # release_number manually to not have it float with the version of the mirror server
 #release_number=44
 mirror_root=/opt/mirror
@@ -170,7 +171,7 @@ Notes on the script:
 
 ## Scheduling
 
-Finally update the file permissions and make a crontab for the user that will
+Finally, update the file permissions and make a crontab for the user that will
 be running the mirror.
 ```sh
 sudo chown -R muser:muser /opt/mirror
@@ -192,7 +193,7 @@ your needs, running it once a day or less may be appropriate.
 [As of Fedora 45](https://discussion.fedoraproject.org/t/f45-change-proposal-relocate-rpm-repo-configs-to-usr-selfcontained/188916),
 the default repositories are defined in `/usr/share/dnf5/repos.d/` and are no
 longer in `/etc`.  Rather than modifying the default repository configurations
-directly it is better to use
+directly, it is better to use
 [`config-manager`](https://dnf5.readthedocs.io/en/latest/dnf5_plugins/config-manager.8.html)
 to change the location of the repositories.  Assuming the
 repositories used are as in the example above, the following should be
