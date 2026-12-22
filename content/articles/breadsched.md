@@ -1,12 +1,13 @@
 +++
 date = '2026-09-08T15:32:15-04:00'
+lastmod = '2026-11-30T08:22:08-04:00'
 title = 'BreadSched'
 description = 'A household cash-flow, budgeting, and projection tool, written in Python, that can import GnuCash data and track FSA claims.'
 categories = ['tech']
 tags = ['finance', 'software']
 +++
 
-## GNUcash is Great for Many Things
+## GnuCash is Great for Many Things
 
 For a long while I have used [GnuCash](https://www.gnucash.org/) and some
 spreadsheets to manage my finances. GnuCash has excellent features for
@@ -53,9 +54,9 @@ years ahead with mortgages, savings goals, and retirement projections.
 - **Cash flow and projections.** Scheduled transactions and scheduled
   estimates drive day-by-day cash projections, and saved scenarios allow
   changing projection assumptions and comparing the results.
-- **Flexible spending accounts.** This allows tracking medical expenses though
-  EOB and and FSA reimbursement. This is an important feature that usually
-  winds up tracked in hard to maintain spreadsheets. (more below).
+- **Flexible spending accounts.** This allows tracking medical expenses through
+  EOB and FSA reimbursement. This is an important feature that usually
+  winds up tracked in hard-to-maintain spreadsheets (more below).
 - **Plain old safety.** Books are SQLite files. A verified backup is made
   before any upgrade changes a book, and Verify, Backup and Restore are in the
   application.
@@ -90,7 +91,7 @@ BreadSched keeps the benefit separate from the ledger balance.
 BreadSched is now about 117,000 lines of Python, about 8,700 lines of JavaScript,
 and roughly 81,000 lines of tests (over 3,000 test functions). It is now in
 "beta" and should be generally useful. I use it routinely, in parallel with
-GNUcash for the moment. I expect soon I won't feel the need for GNUcash as
+GnuCash for the moment. I expect soon I won't feel the need for GnuCash as
 a fallback. BreadSched is still new, so it's important to keep independent
 backups and read each release's notes. A book written by one release should
 open in later ones, and the changelog will say when an older book needs an
