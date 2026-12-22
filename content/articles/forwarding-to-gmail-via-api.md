@@ -7,11 +7,13 @@ tags = ['software', 'email', 'python']
 +++
 Google is deprecating, and will [soon turn off](https://support.google.com/mail/answer/16604719),
 Gmail's ability to fetch mail from other servers via POP. (Despite what you may
-have thought, Gmail has apparently never supported fetching over IMAP.) In
-an update, covered in the link above, Google has extended this deprecation to
-it's *send-as* feature as well.  So while this tool will still work, it won't
-be possible to use your Gmail account as your primary interface to reading and
-*responding* to email at another domain.
+have thought, Gmail has apparently never supported fetching over IMAP.)
+Google has since [extended this](https://support.google.com/mail/answer/17101213)
+[enshittification]({{< relref "gmail-enshittification" >}}) to its *send-as*
+feature as well.  So while this tool will still work, it won't be possible to
+use your Gmail account as your primary interface to reading and *responding*
+to email at another domain.
+
 Forwarding by SMTP is not a good substitute: forwarded messages commonly fail
 [SPF](https://www.rfc-editor.org/info/rfc7208/),
 [DKIM](https://www.rfc-editor.org/info/rfc6376/), and
@@ -21,11 +23,6 @@ server is no longer an authorized sender for the original domain. (The
 but it depends on the receiving side trusting you.) So I turned to Gmail's API,
 and after a little more research than I wanted, I wrote a modest Python script.
 
-In [an updatex](https://support.google.com/mail/answer/17101213)
-Google has extended this [enshittification]({{< relref "gmail-enshittification" >}}) to
-it's *send-as* feature as well.  So while this tool will still work, it won't
-be possible to use your Gmail account as your primary interface to reading and
-*responding* to email at another domain.
 ## gmailSender
 
 [gmailSender](https://github.com/hdholm/gmailSender) reads email on standard
@@ -34,12 +31,9 @@ Gmail account using the
 [Gmail API](https://developers.google.com/workspace/gmail/api/reference/rest/v1/users.messages/import).
 This is mailbox delivery, not a way to send mail to arbitrary recipients. The
 destination account must grant OAuth access. A server for my own domain can
-receive a message and pass it to the script, which imports it into an Oauth
-authorized Gmail mailbox.
+receive a message and pass it to the script, which imports it into an OAuth-authorized Gmail mailbox.
 
-Later this year Google will likely also disable sending mail through a remote
-server ("send mail as"). Once that happens you will no longer be able to reply
-from Gmail as an address hosted elsewhere. This is yet another example of
+Removing these features is yet another example of
 [enshittification](https://us.macmillan.com/books/9780374619329/enshittification/),
 which seems to be ["the way of things"](https://pluralistic.net/2024/04/04/teach-me-how-to-shruggie/#kagi)
 at Google. I wrote more about that in
