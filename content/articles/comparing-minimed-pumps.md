@@ -7,7 +7,8 @@ tags = ['diabetes', 'medical-devices','healthcare']
 +++
 I have used MiniMed insulin pumps for many years. I recently upgraded from a
 [MiniMed 780G](https://www.minimed.com/en-us/products/minimed-780g-insulin-pump-system)
- to a [MiniMed Flex](https://www.minimed.com/en-us/products/minimed-flex-system).
+
+to a [MiniMed Flex](https://www.minimed.com/en-us/products/minimed-flex-system).
 Overall the Flex is an improvement, but there are some things I wish were
 different.
 
@@ -22,14 +23,18 @@ algorithm updates may be available only for the Flex.
   and needs about 30 minutes a week, instead of the AA batteries the 780G uses.
 - **[+] Phone control.** It is controlled from a smartphone, so it is less
   obtrusive. You can wear it under clothing because you never need to touch it.
-- **[−] Phone only.** The Flex can *only* be controlled from a smartphone.
-  Flex continues delivery according to its current settings and mode when it
-  doesn't have communication with the phone. SmartGuard can continue while the
-  sensor remains connected. Without the phone, however, the user cannot give
-  a manual bolus or manage alerts through the app. The pump itself shows
-  nothing except LED color changes indicating the severity of alarms which
-  must be reviewed and cleared on the phone. The necessity of the phone
-  can be a real problem in some environments.
+- **[−] Phone only.** The Flex can *only* be controlled from a
+  smartphone.  The Flex continues delivery according to its current
+  settings and mode when it can't talk to the phone. SmartGuard can
+  continue while the sensor remains connected. Without the phone,
+  however, you can't give a manual bolus or manage alerts through the
+  app. The pump itself shows nothing except LED color changes
+  indicating the severity of alarms, which must be reviewed and
+  cleared on the phone. Needing the phone can be a real problem in
+  some environments. The phone is, as you'd expect, requied for
+  infusion set and reservoir changes. I find juggling the phone in
+  addition to all the other necessary items during a chnage pretty
+  inconvenient.
 - **[+] Smaller.** The Flex is somewhat smaller than the 780G, although I find
   the 780G small enough, and in use the Flex does not feel much smaller.
 - **[−] Accessories.** The Flex is new. Although it is better suited to being
