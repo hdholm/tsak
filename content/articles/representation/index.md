@@ -337,7 +337,7 @@ resistance. It does **not** make their preferred rules appropriate for
 the rest of us.
 
 The same insiders-write-the-rules problem shows up elsewhere. Campaign
-spending is covered in [money in politics]({{< relref "money-in-politics" >}})), the
+spending is covered in [money in politics]({{< relref "money-in-politics" >}}), the
 Supreme Court's appointment and ethics rules in [the Supreme
 Court](../supreme-court/), and the economic version of it in [economic
 policy](../economic-policy/). Healthcare is a good test case of why a
