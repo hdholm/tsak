@@ -1,12 +1,13 @@
 +++
 date = '2026-11-30T20:20:00-05:00'
+date = '2026-12-08T11:54:00-05:00'
 title = 'Dayfinder: Picking a Day of the Week for a Group'
 description = 'A deliberately simple Python CGI script and SQLite database that lets a small group vote on which days of the week work. Stand it up, use it for a few days, delete it.'
 categories = ['tech']
 tags = ['software', 'python', 'web']
 +++
 A while ago a small group I belong to needed to pick a day of the week to meet.
-Nobody wanted a back-and-forth e-mail or group texts, and the general-purpose
+Nobody wanted a back-and-forth of e-mail or group texts, and the general-purpose
 scheduling sites want specific dates and ask a lot of people who just want to
 say "Tuesdays are bad". I wanted something much simpler: each person marks each
 day of the week as good, workable, or impossible, and everyone can see the
@@ -16,8 +17,7 @@ It is meant to be stood up, used for a few days, and thrown away. Once the group
 has picked a day, you delete the script and its database and nothing is left
 behind. That shapes everything below. There are no long-term accounts 
 and no attempt to be anything more than a sign-up sheet that does
-the arithmetic. It is explicitly NOT a robust scheduling tool, just a
-quick-and-dirty sign-up sheet.
+the arithmetic.
 
 The code lives in its own repository,
 [hdholm/dayfinder](https://github.com/hdholm/dayfinder), along with a README
@@ -241,17 +241,16 @@ and so there are some things to consider.
 I tested all of this by running the script as a real CGI process against scratch
 databases, including hostile nicknames, forged and missing form tokens, expired
 sessions, and the plain-HTTP and HTTPS cases above. That is a long way from a
-security audit, and I would still not put it anywhere that matters. For a dozen
-friends choosing a day, it is plenty.
+security audit, but for a dozen friends choosing a day it is plenty.
 
 ## Why publish it
 
 Mostly because the *shape* of the thing was useful to me. A form, a table, and
-a database you can query by hand will take you a long way, and most of the work
-in a tool like this is building the machinery around a simple question. Setting
-up the script mechanics, logins, cookies, DB, etc. just to ask what day works.
+a database you can query by hand will take you a long way.  Most of the work in
+a tool like this is the machinery around a simple question: logins, cookies, a
+database, etc., all just to ask what day works.
 If you have a similar small problem, you now have a starting point. If it is
-for people beyond your own group, or has to last, You should probably start with
+for people beyond your own group, or has to last, you should probably start with
 a real framework, and not write login code at all.
 
 The script, its README, and its tests are on
