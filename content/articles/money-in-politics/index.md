@@ -1,5 +1,6 @@
 +++
 date = '2026-10-11T20:59:14-04:00'
+lastmod = '2026-10-14T00:45:00-04:00'
 title = 'Money in Politics'
 description = 'Reversing Citizens United while protecting political speech and widening participation'
 categories = ['public-policy']
@@ -37,7 +38,7 @@ an advertisement. A law controlling political spending can therefore
 control opportunities to communicate.
 
 That is the serious free-speech argument against careless regulation,
-and it should not be dismissed just because a wealthy speaker invokes
+and it doesn't go away just because a wealthy speaker is the one making
 it. A rule that restricts a corporation today can be turned on a
 union, a neighborhood group, or a dissident publisher tomorrow. But we
 need to remind ourselves over and over, as our political system has
@@ -60,7 +61,7 @@ and a candidate's spending of personal funds.[^buckley]
 A contribution hands resources to a campaign. An independent
 expenditure buys political advocacy outside the campaign, without
 coordination. Both can move an election, but the law treats them
-differently. So reform can't be reduced to one decision or the slogan
+differently. So there's more to fix than one decision or the slogan
 that money is speech.
 
 ## Where We Are
@@ -140,8 +141,7 @@ little time, money, or information to respond.
 
 Robert Reich argues that wealth shapes the rules of the market, so
 that political influence and economic advantage reinforce each
-other.[^reich] That is a political-economic argument, not a claim that
-every lobbying contact is illegal. He is largely right, and [the
+other.[^reich] He is largely right, and [the
 economic policy article](../economic-policy/) follows that feedback
 loop. Campaign finance is one part of a larger question: who gets an
 effective voice when the rules are written?
@@ -177,7 +177,7 @@ organized speech would damage democracy. So would one that exempts
 every incorporated entity without asking how its election spending is
 financed. But again, people matter. Organizations should be a
 reflection of their people and a handful of powerful donors should not
-be able to hide behind an "organization" that is nothing more that a
+be able to hide behind an "organization" that is nothing more than a
 name.
 
 Consistent treatment should be a central principle, not a list of favored
@@ -215,8 +215,8 @@ Overruling *Citizens United* would not erase *Buckley*, *SpeechNow*,
 or every related rule. A serious proposal has to say which spending
 can be regulated, which contributions can be limited, and how
 organizations are classified.  Nor would reversal cure polarization,
-make candidates honest, or end unequal media ownership. That is a
-reason to define the proposal honestly, not to give up on it.
+make candidates honest, or end unequal media ownership. None of that is a reason
+to give up on it.
 
 ### Work on reforms that don't require waiting
 
@@ -224,9 +224,9 @@ We should pursue a parallel package:
 
 - Timely, usable disclosure of significant election spending and its
   sources, with protection where disclosure creates a substantiated risk.
-  This should trace to individual citizens and once again only people,
-  not corporations or unions, make decisions and should have free
-  speech rights.
+    This should trace back to individual citizens.  Once again, only people,
+  not corporations or unions, make decisions, and people are who should have
+  free speech rights.
 - Real enforcement of coordination and source restrictions.
 - Voluntary public financing built around broad participation, small
   contributions, or voter-directed vouchers.
@@ -239,8 +239,8 @@ The details must fit constitutional limits. In *Arizona Free
 Enterprise Club v. Bennett* (2011) the Court struck down a
 public-funding mechanism that increased a candidate's subsidy when
 opponents or independent groups spent more. Matching a qualifying
-small donation is different. Good intentions don't make every funding
-formula lawful or effective.[^arizona]
+small donation is different, but any funding formula has to be written with
+that decision in mind.[^arizona]
 
 ### Protect reform from the people administering it
 
@@ -264,7 +264,7 @@ give up every practical safeguard against buying control of it.
 
 ## References and Further Reading
 
-Court decisions and official FEC explanations establish the legal distinctions. The public-financing programs are examples rather than proposed national statutory text. Recommendations in this article are policy judgments.
+
 
 [^buckley]: FEC, [Buckley v. Valeo](https://www.fec.gov/legal-resources/court-cases/buckley-v-valeo/), with links to the 1976 decision and case documents.
 [^citizens]: FEC, [Citizens United v. FEC](https://www.fec.gov/legal-resources/court-cases/citizens-united-v-fec/), including the independent-spending holding, retained disclosure requirements, and unchanged corporate-contribution ban.
