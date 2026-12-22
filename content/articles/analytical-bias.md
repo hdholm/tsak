@@ -1,45 +1,39 @@
 +++
 date = '2026-12-11T14:55:00-05:00'
-title = 'Your Mind Plays Favorites: A Friendly Guide to Analytical Bias'
+lastmod = '2026-11-29T14:52:00-04:00'
+title = 'Your Mind Plays Favorites: A Field Guide to Analytical Bias'
 description = 'Nine common biases that lead careful thinkers astray, with a real example and a practical habit for each.'
 categories = ['culture']
 tags = ['critical-thinking', 'cognitive-bias']
 +++
-Let's talk about something every one of us does, every single day, without
-noticing: we fool ourselves.
-
-Not because we're foolish. Because we're human. Your brain is a wonderful
-machine. It takes shortcuts so you can get through the day without weighing
-every decision from scratch. Most of the time, those shortcuts serve you well.
-
-However, when you *analyze* something, or even jsut react to it quickly, whether
-it's a spreadsheet, a news story, a business decision, or an
-argument with your brother-in-law, those same shortcuts can lead you astray.
-Psychologists call these errors **biases**. Knowing their names won't make you
-immune. But it can help you recognize them and resist their sway.
-
-So let's talk about them, one at a time.
+We all fool ourselves, every day, mostly without noticing.  It's not that we're
+foolish.  Our brains take shortcuts so we can get through the day without
+weighing every decision from scratch, and most of the time the shortcuts work.
+But when you *analyze* something, or just react to it quickly, whether it's a
+spreadsheet, a news story, a business decision, or an argument with your
+brother-in-law, the same shortcuts can lead you astray.  Psychologists call
+these errors **biases**.  Knowing their names won't make you immune, but it
+helps you catch them.
 
 ## 1. Confirmation bias: seeing what you already believe
 
 Confirmation bias is the tendency to look for, notice, and remember evidence
 that supports what you already think, and to wave away evidence that doesn't.
 
-Here's a classic demonstration. In 1960, psychologist Peter Wason gave people
+In 1960, psychologist Peter Wason gave people
 three numbers, 2, 4, 6, and asked them to discover the rule behind them. Most
 guessed "even numbers going up by two" and then tested only sequences that
 *fit* that guess: 8, 10, 12. Yes! 20, 22, 24. Yes! They felt certain. They were
 wrong. The real rule was simply "any three ascending numbers." They never tried
 a sequence that could have proven them wrong.
 
-That's the trap. We test our ideas the way a proud parent judges a school play.
-Lovingly. Generously. And not very accurately. It's the same instinct that
-leads us to pick news sources and social feeds that tell us we were right all
+We test our ideas the way a proud parent judges a school play.  The same
+instinct leads us to pick news sources and social feeds that tell us we were right all
 along.
 
-**What to do about it:** Before you conclude, ask yourself a question:
-*What would I expect to see if I were wrong?* Then go look for it. It's okay to
-find it. Changing your mind isn't losing. For news stories specifically, I
+**What to do about it:** Before you conclude, ask
+*what would I expect to see if I were wrong?* Then go look for it. If you find
+it, change your mind. For news stories specifically, I
 sometimes find [Ground News](https://ground.news/) useful, although it's not a
 panacea.
 
@@ -53,7 +47,7 @@ In a famous 1974 study, Amos Tversky and Daniel Kahneman spun a wheel of
 fortune in front of people. It landed on either 10 or 65. Then they asked: what
 percentage of African countries are in the United Nations? People who saw 10
 guessed around 25 percent. People who saw 65 guessed around 45 percent. A
-spinning wheel. Changed their answer. By twenty points.
+spinning wheel moved the answer by twenty points.
 
 You see this everywhere. The "original price" on a sale tag. The first salary
 number in a negotiation. Last year's budget, which quietly becomes this year's
@@ -78,8 +72,7 @@ In analysis, this shows up when one memorable customer complaint, one viral
 story, or one bad quarter shapes the whole picture.
 
 **What to do about it:** Ask, *How often does this actually happen?* Then find
-the base rate, the boring, unglamorous number. Feelings are real and they
-matter. But they aren't data.
+the base rate, the boring number. Feelings matter, but they aren't data.
 
 ## 4. Survivorship bias: the ones who didn't make it
 
@@ -97,14 +90,13 @@ We make Wald's mistake all the time. We study the college dropout who became a
 billionaire and forget the thousands who simply dropped out. We read the
 success stories and never meet the quiet failures.
 
-**What to do about it:** Always ask, *Who is missing from this picture?* The
-answer is often the most important part of the story.
+**What to do about it:** Always ask, *Who is missing from this picture?*
 
 ## 5. Selection and sampling bias: asking the wrong crowd
 
 Selection bias happens when the group you study isn't a fair picture of the
 group you want to understand. It doesn't matter how big your sample is. If it's
-tilted, your answer is tilted.
+tilted, so is your answer.
 
 In 1936, *The Literary Digest* mailed millions of presidential straw-poll
 ballots and got back more than two million. Its prediction: Alf Landon would
@@ -132,16 +124,14 @@ an event turned out, they rated that outcome as far more predictable than they
 had beforehand. They also misremembered their own earlier predictions as closer
 to what actually happened.
 
-Why does this matter? Because if you believe the past was easy to predict,
-you'll believe the future is too. And you'll judge yesterday's decisions
-unfairly, including your own. A good decision can still have a bad outcome.
-That's not failure. That's uncertainty.
+If you believe the past was easy to predict, you'll believe the future is too.
+You'll also judge yesterday's decisions unfairly, including your own. A good
+decision can still have a bad outcome, because the world is uncertain.
 
 **What to do about it:** Write your predictions down *before* you know the
-result, with your reasons. Later, compare. It's humbling. And humble is a very
-good place for an analyst to be. We don't want to believe it, but often what
+result, with your reasons. Later, compare. It's humbling. We don't want to believe it, but often what
 we remember isn't quite what happened. Our memories are stored in our brains,
-which combines past events, emotions, and new information to produce what we
+which combine past events, emotions, and new information to produce what we
 **know** happened.
 
 ## 7. Overconfidence bias: more sure than we should be
@@ -155,12 +145,12 @@ If people were well calibrated, the true answer would land inside their range
 about 9 times out of 10. In study after study, it lands inside far less often,
 frequently around half the time or worse. Experts are not exempt.
 
-Confidence feels good. It's also contagious, which is why a confident forecast
+Confidence is contagious, which is why a confident forecast
 can sweep a room even when the evidence behind it is thin.
 
 **What to do about it:** Widen your ranges. Say "I'm not sure" out loud when
-it's true; it's a sign of strength, not weakness. And keep score of your past
-calls so your confidence is earned, not assumed.
+it's true. And keep score of your past calls so you know how much confidence
+you've earned.
 
 ## 8. Groupthink and the bandwagon effect: going along to get along
 
@@ -179,15 +169,15 @@ swallow it.
 **What to do about it:** Invite disagreement on purpose. Assign someone to
 argue the other side. Leaders, speak last, so your view doesn't settle the
 question before others have had their say. And if you're the one with the
-question, ask it kindly. You may be helping everyone in the room.
+question, ask it.  Odds are you aren't the only one wondering.
 
 ## 9. Motivated reasoning: when politics does the math
 
 Motivated reasoning is what happens when we want a particular answer, so our
-thinking works backward from it. Nowhere is it stronger than in politics, and
-nobody, left or right, gets a pass.
+thinking works backward from it. It's strongest in politics, and
+neither left nor right gets a pass.
 
-Yale researcher Dan Kahan and his colleagues showed this with a clever
+Yale researcher Dan Kahan and his colleagues showed this with an
 experiment
 ([study](https://www.cambridge.org/core/journals/behavioural-public-policy/article/abs/motivated-numeracy-and-enlightened-selfgovernment/EC9F2410D5562EF10B7A5E2539063806)).
 They gave people a small table of data and asked what it showed. When the table
@@ -198,7 +188,7 @@ alike stumbled when the data cut against their side. And the people best at
 math were often the most polarized, because they were better at talking
 themselves into the answer they preferred.
 
-You can watch it happen in national polling, too. Gallup has found that
+It shows up in national polling too. Gallup has found that
 Americans' views of the economy swing sharply depending on which party just won
 the White House
 ([Gallup](https://news.gallup.com/opinion/polling-matters/287105/partisan-polarization-ratings-economy.aspx)).
@@ -210,12 +200,12 @@ overnight. The team in charge did.
 statistic, a poll, or a study, ask: *If this exact evidence pointed the other
 way, politically, would I judge it the same?* Be especially careful with any
 claim that makes your side look wonderful and the other side look foolish.
-That's exactly the kind your brain will wave through without checking its ID.
+Your brain will wave that one through without checking its ID.
 
 ## Keeping your thinking honest
 
-Here's the bottom line: you can't switch your biases off. Nobody can. But you
-can build habits that catch them before they cost you.
+You can't switch your biases off, but you can build habits that catch them
+before they cost you.
 
 - **Look for the evidence against you.** If you can't name what would change
   your mind, you aren't analyzing. You're defending.
@@ -227,13 +217,8 @@ can build habits that catch them before they cost you.
   didn't come back all count.
 - **Write predictions down.** Then check them honestly.
 - **Run the flip test.** Judge evidence the same way whichever side it helps.
-- **Make room for dissent.** The quiet person with a question may be the most
-  valuable one in the room.
+- **Make room for dissent.** The quiet person with a question may have the one
+  you need.
 
-Thinking clearly takes courage. It means being willing to say, "I might be
-wrong." That isn't a weakness. It's one of the finest things a grown-up mind
-can do.
-
-And remember: you don't have to be perfect to be a good thinker. You just have
-to keep trying, keep asking, and keep caring about what's true. I think you can
-do that. I really do.
+None of this is comfortable, since it means being willing to say "I might be
+wrong."  It beats being confidently wrong.
