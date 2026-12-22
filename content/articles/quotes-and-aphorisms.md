@@ -1,5 +1,6 @@
 +++
 date = '2026-09-30T23:30:08-04:00'
+lastmod = '2026-11-29T09:32:00-040:00'
 title = 'Quotes and Aphorisms'
 description = 'A collection of quotes and aphorisms I find myself revisiting, with sources when available.'
 categories = ['culture']
@@ -23,7 +24,7 @@ somewhere convenient. You can read along. Where I could, I have noted a source.
   credited to George Bernard Shaw, but I have not found a solid source. Shaw's
   [Wikiquote page](https://en.wikiquote.org/wiki/George_Bernard_Shaw) tracks
   attribution questions.)*
-- Great Britain and the United States are two nations devided by a common
+- Great Britain and the United States are two nations divided by a common
   language.
 
 ## Notable Personalities
@@ -40,11 +41,11 @@ somewhere convenient. You can read along. Where I could, I have noted a source.
   The sentiment goes back at least to
   [Proverbs 26:4](https://www.biblegateway.com/passage/?search=Proverbs+26%3A4).
 - "I must be willing to give up what I am in order to become what I will
-  be."---Commonly attributed to Albert Einstein
+  be."---Commonly attributed to Albert Einstein.
 - "Do not put off until tomorrow what can be put off till day-after-tomorrow
   just as well."---[Mark Twain](https://www.twainquotes.com/Procrastination.html)
 - "Politicians and diapers must be changed often, and for the same
-  reason,"---[Definitely not Mark
+  reason."---[Definitely not Mark
   Twain](https://www.reuters.com/article/fact-check/quote-comparing-politicians-and-diapers-falsely-attributed-to-mark-twain-idUSL1N2P21VE/)
 - “War is the province of uncertainty; three-fourths of the things on which
   action in war is based lie hidden in the fog of uncertainty.”---[Carl von
@@ -53,7 +54,7 @@ somewhere convenient. You can read along. Where I could, I have noted a source.
   crime.”---Ernest Hemingway, ["Treasury of the Free World". Book by Ben
   Raeburn. Introduction to the book, 1946.](https://www.azquotes.com/quote/815663)
 - "Don't hit at all if it is honorably possible to avoid hitting; but never
-  hit softly"---Theodore Roosevelt, [Theodore Roosevelt: an Autobiography
+  hit softly."---Theodore Roosevelt, [Theodore Roosevelt: an Autobiography
   (1913)](https://kwize.com/quote/3485)
 - "You can't save others from themselves because those who make a perpetual
   muddle of their lives don't appreciate your interfering with the drama they've
@@ -110,8 +111,7 @@ somewhere convenient. You can read along. Where I could, I have noted a source.
   repentance, baptism without church discipline, Communion without
   confession, absolution without personal confession. Cheap grace is
   grace without discipleship, grace without the cross, grace without
-  Jesus Christ, living and incarnate."---Dietrich Bonhoeffer,[The Cost
-  of
+  Jesus Christ, living and incarnate."---Dietrich Bonhoeffer, [The Cost of
   Discipleship](https://www.goodreads.com/quotes/423945-cheap-grace-means-grace-sold-on-the-market-like-cheapjacks)
 
 ## Literature and Television
@@ -133,16 +133,16 @@ somewhere convenient. You can read along. Where I could, I have noted a source.
   take great comfort in the general hostility and unfairness of the
   universe."---Marcus Cole to Dr. Franklin, in "A Late Delivery from Avalon"
   (*Babylon 5*, season 3).
-- "Decisions are made by those who show up."---President Bartlett, [*The West
+- "Decisions are made by those who show up."---President Bartlet, [*The West
    Wing*](https://www.youtube.com/watch?v=XVwBD3Ced40&t=56s) (written by Aaron Sorkin)
 - "Just stand there in your wrongness and be wrong and get used to it."---President
-   Bartlett, [*The West Wing*](https://www.youtube.com/watch?v=Apqk2hvN3Vc&t=2s)
+   Bartlet, [*The West Wing*](https://www.youtube.com/watch?v=Apqk2hvN3Vc&t=2s)
    (written by Aaron Sorkin)
 - "There's literally no one in the world that I don't hate right now."---Toby
-  Zigler, [*The West Wing*](https://www.youtube.com/watch?v=dtKt2YJOnLA)
+  Ziegler, [*The West Wing*](https://www.youtube.com/watch?v=dtKt2YJOnLA)
   (written by Aaron Sorkin) 
 - "A day can really slip by when you're deliberately avoiding what you're
-  supposed to do."---Bill Watterson, There's Treasure Everywhere (Calvin and
+  supposed to do."---Bill Watterson, *There's Treasure Everywhere* (Calvin and
   Hobbes, #10)
 
 ## Music
@@ -156,8 +156,8 @@ somewhere convenient. You can read along. Where I could, I have noted a source.
   Plans that either come to naught  
   Or half a page of scribbled lines.---Pink Floyd, [*Time*](https://www.youtube.com/watch?v=mi8LoDMW09Q)
 - Be more heart, and less attack---NEEDTOBREATHE, [*More Heart, Less Attack*](https://www.youtube.com/watch?v=_KEPEI5hzOs&ra=m)
-- Did you exchange a walk on part in the war for a lead role in a cage---Pink
-  Floyd [*Wish You Were Here*](https://www.youtube.com/watch?v=Yi8EjAHoIjM)
+- Did you exchange a walk-on part in the war for a lead role in a cage---Pink
+  Floyd, [*Wish You Were Here*](https://www.youtube.com/watch?v=Yi8EjAHoIjM)
 
 ## History
 
