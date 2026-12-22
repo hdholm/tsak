@@ -1,6 +1,6 @@
 +++
 date = '2026-09-06T01:50:01-04:00'
-date = '2026-11-29T07:03:00-04:00'
+lastmod = '2026-11-29T07:03:00-04:00'
 title = 'Local Fedora Mirror'                                      
 description = 'Building a lightweight local mirror of Fedora repositories with dnf reposync, createrepo_c and nginx.'
 categories = ['tech']

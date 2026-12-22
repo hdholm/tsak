@@ -1,25 +1,22 @@
 +++
 date = '2026-11-30T20:30:00-05:00'
+lastmod = '2026-12-01T00:29:00-04:00'
 title = 'ModemCheck: Scraping a Cable Modem, and Why I Stopped'
 description = 'A small Python tool that watched a Netgear cable modem for signal and error trends, now abandoned, and what the way it was built is still good for.'
 categories = ['tech']
 tags = ['software', 'python', 'networking']
 +++
-Some projects end because you finish them, and some because you lose interest.
-This one ended because the hardware went away. I moved to a different home in
-a different US state and my Internet is now provided by
-an ISP that requires its own modem and does not allow access into that modem's
+This project ended because the hardware went away. I moved to a different
+home in a different US state and my Internet is now provided by an ISP that
+requires its own modem and does not allow access into that modem's
 interface. [ModemCheck](https://github.com/hdholm/modemcheck), the Python
 tool I wrote to monitor my own cable modem, has nothing left to monitor. The
-last commit was in March 2023 and the sample output page it feeds is frozen
-where it was left. It is, for practical purposes, abandonware.
+last commit was in March 2023.  It is, for practical purposes, abandonware.
 
-I am leaving the code up, under the MIT license, for two reasons. The first is
-that if you happen to own a Netgear CM1150V it may still be useful. The second
-is the one I care more about. The way I built it is, I think, a good model for
-how to learn about a device nobody gave you documentation for, and then build
-something useful around it. The README tells that story at length. This is the
-short version.
+I am leaving the code up, under the MIT license.  If you happen to own a
+Netgear CM1150V it may still be useful, and I think how I built it is a decent
+example of figuring out a device nobody gave you documentation for.  The
+README tells that story at length. This is the short version.
 
 ## What it did
 
@@ -33,12 +30,12 @@ couple of Python files.
 I wrote it because my cable service had been bumpy, and the modem only reports
 its error counts as totals since it last booted. That is not much help when you
 want to tell a service tech that the problem happens on one frequency, at
-night, in bursts. A graph of error *changes* over time is helpfull. The README
+night, in bursts. A graph of error *changes* over time is helpful. The README
 has the full backstory, which involves a known firmware bug, more than a year of
 waiting for a fix that existed but had not been pushed to my modem, and an
 argument with a tier 1 support technician about who is allowed to update a
 cable modem's firmware. (It is the cable company, under the DOCSIS standard,
-and not you.) You would think cable modems would have a user facing SNMP
+and not you.) You would think cable modems would have a user-facing SNMP
 interface for basic information like this, but I have yet to encounter a cable
 modem that provides it.
 
@@ -46,8 +43,7 @@ modem that provides it.
 
 I teach, from time to time, an introductory Python class aimed at people who
 want to write useful scripts for themselves. This project turned out to be an
-excellent example of how that actually goes, because nothing about it went
-the way I first expected.
+excellent example of how that actually goes.
 
 I started by pointing a browser at the modem.
 
@@ -98,27 +94,23 @@ line highlighted.
    display script every couple of hours and copies the result to a web server.
 
 Each of those was a surprise, and each took a bit of trial and error. That is
-how it goes in practice, and it is the thing I most wanted a class to see:
-useful scripts rarely work the first way you try them.
+what I most wanted a class to see: useful scripts rarely work the first way
+you try them.
 
 ## What it taught me
 
 - **Look at what is really there before choosing the tool.** I assumed HTML
-  scraping, and the right tool turned out to be a regular expression and an
-  understanding of how the page was built. Five minutes of reading the page
-  source saved a lot of wrong effort.
+  scraping, and wound up with a regular expression. Five minutes of reading the
+  page source saved a lot of wasted effort.
 - **The clever route is not always the simple one.** I worked out the modem's
   boot time from its own clock and uptime, because it seemed useful to know,
   and that took a surprising amount of effort. In retrospect, reading the time
   on the machine running the script would have been much simpler.
-- **A dull, restartable service beats a clever one.** Most of the useful
-  engineering in the project is the systemd unit, the five-second restart, and
-  the rotated log, none of which is interesting and all of which is why it
-  kept working for years.
-- **Devices you do not control can change under you, or go away.** The modem
-  was "customer owned" but completely controlled by the cable company, and in
-  the end I changed ISPs and lost access to the interface altogether. If
-  something you depend on is someone else's equipment, assume it is temporary.
+- **Boring is good.** The systemd unit, the five-second restart, and the
+  rotated log are why it kept working for years.
+- **"Customer owned" doesn't mean you control it.** The cable company
+  controlled that modem completely, and in the end I changed ISPs and lost
+  access to a modem interface altogether.
 
 ## Where it is now
 
