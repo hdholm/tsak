@@ -1,5 +1,6 @@
 +++
 date = '2026-09-07T12:49:08-04:00'
+lastmod = '2026-10-10T08:30:08-04:00'
 title = 'Constructing this Site'
 description = 'Why I chose Hugo for this, removed the theme, and added static search with Pagefind.'
 categories = ['tech']
@@ -32,10 +33,10 @@ site carries only the pieces it uses.
 
 ## Adding search without a server
 
-In that same Greg Vedder article I learned about
+In that same Greg Vedders article I learned about
 [Pagefind](https://pagefind.app/) and included that as well. Being able to
-have search available while still maintaining a completely static site, and
-thus much less complex, site is a huge benefit.
+have search while still keeping a completely static, and thus much less
+complex, site is a huge benefit.
 
 ## How it fits together
 
@@ -61,12 +62,12 @@ sudo dnf --refresh install golang hugo
 ## Making it automated
 
 Once the site was functioning well, making it easy to update was the next
-priority. This is pretty straightforward from a technical standpoint. Manage
-the whole site with [git](https://git-scm.com/) version control, commiting
-changes to [GitHub](https://github.com) and use GitHub's continuous integration
-(CI) model use a GitHub action to build and
-[rsync](https://en.wikipedia.org/wiki/Rsync) the site whenever changes are pushed to
-GitHub.
+priority. This is pretty straightforward from a technical standpoint. I manage
+the whole site with [git](https://git-scm.com/) version control, committing
+changes to [GitHub](https://github.com), and use GitHub's continuous
+integration (CI) to have a GitHub action build and
+[rsync](https://en.wikipedia.org/wiki/Rsync) the site whenever changes are
+pushed.
 
 ## References
 
