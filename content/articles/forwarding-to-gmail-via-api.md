@@ -1,6 +1,6 @@
 +++
 date = '2026-09-07T23:05:01-04:00'
-date = '2026-10-08T01:47:01-04:00'
+lastmod = '2026-10-08T01:47:01-04:00'
 title = 'Forwarding to Gmail via API'
 description = 'gmailSender, a small Python tool that inserts mail from your own domain directly into Gmail through the API.'
 categories = ['tech']
