@@ -1,5 +1,6 @@
 +++
 date = '2026-09-08T00:05:01-04:00'
+lastmod = '2026-11-04T15:42:01-04:00'
 title = 'Decrypting Disks without Passwords on Reboot'
 description = 'Using Clevis and a Tang server running on an OPNsense firewall to unlock LUKS-encrypted disks automatically at boot.'
 categories = ['tech']
