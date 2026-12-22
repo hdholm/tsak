@@ -5,7 +5,7 @@ description = 'Moving from sick care to healthcare through universal coverage an
 categories = ['public-policy']
 tags = ['healthcare','medicare','economics']
 series_order = 5
-lastreviewed = 2026-10-14
+lastreviewed = 2026-12-21
 +++
 
 A healthcare system should help people stay well, catch problems early, and
@@ -46,20 +46,19 @@ change your coverage even though your medical needs haven't changed. The
 system sorts people by how they qualify for payment instead of by what care
 they need.
 
-Insurance is supposed to pool risk. Illness is unpredictable for an
-individual, but a population can finance care together. The question
-isn't whether we pool risk; we already do. It is how many pools we
-have, who can get into them, and how much effort goes into moving
-money among them.  Additionally, health risk is increasingly more
-determinable than controllable.  When an insurance provider can
-determine based on someone's current health, genetic makeup,
-neighborhood, and profession how likely they are to need expensive
-care, an individual can find themselves priced out of healthcare, even
-care to help mitigate those risks because of factors outside their
-control.  That's not pooled risk, that's high-stakes gambling with the
-insurance industry house always in a position to win.
+Insurance is supposed to pool risk. Illness is unpredictable for any one
+person, but sharing the risk across a population keeps at least the cost of
+it from being catastrophic. We already pool risk. The question is how many
+pools we have, who can get into them, and how much effort goes into moving
+money among them.  Additionally, health risk is increasingly easier to
+predict than to control.  When an insurer can work out from someone's
+current health, income, genetic makeup, neighborhood, and profession how
+likely they are to need expensive care, that person can be priced out of
+healthcare, even the care that would reduce the risk, because of factors
+outside their control.  That's not pooled risk, that's high-stakes gambling
+with the insurance industry as the house, always in a position to win.
 
-### We built payment around episodes, not health
+### Payment has become unlinked from care
 
 It is easier to bill for a procedure than for the patient who never
 deteriorated because a clinician noticed a problem, adjusted
@@ -67,29 +66,41 @@ treatment, or coordinated follow-up. When those quieter services are
 poorly funded, a system rewards responding to illness more reliably
 than preventing it.
 
+The current system shifts burdens from insurers and other corporations
+to healthcare providers and patients. A 2014 study found that physicians
+spent about one-sixth of their working hours on administration.[^study]
+That is only a fraction of the total time physicians, healthcare staff,
+and patients spend managing insurance reimbursement, FSA plans, prior
+authorizations, and the like. These costs are real and significant, but
+they are often left out when we discuss how economically
+"efficient" the healthcare system is. The work has been moved from the
+corporations and insurers to the people trying to get and provide care.
+
 Healthcare includes prevention, timely diagnosis, treatment,
 rehabilitation, and the continuing work of living with chronic
 disease. Primary care is the usual source of care across all of that,
 as AHRQ's discussion of primary care and patient safety
 emphasizes.[^primarycare] "Sick care" describes an imbalance: we wait
-until a problem is severe, then deploy expensive resources.  Emergency
-departments, specialists, and intensive care units do indispensable
-work. They shouldn't have to make up for a primary care system people
-can't reach.
+until a problem is severe, then deploy expensive resources. Americans in
+particular seem to prefer solving problems to preventing them. Emergency
+departments, specialists, and intensive care units do indispensable work.
+When they have to make up for a primary care system that failed because of
+cost, access, or anything else, people suffer for lack of preventive care
+and resources are diverted from the truly unforeseeable emergencies.
 
 ### We confused insurance choice with medical choice
 
 Choosing among insurers is not choosing a physician. A person can have
 several plans available and find that each excludes their doctor or
 puts up a different barrier. An insurance card also doesn't create a
-clinic. Financing and delivery are separate responsibilities, and a
-workable reform has to address both.
+clinic. Financing and delivery are separate responsibilities, and
+workable reform needs to address both.
 
 ## Where We Are
 
 ### We spend enough to expect better
 
-CMS reports national health spending reached **$5.3 trillion in
+CMS reports that national health spending reached **$5.3 trillion in
 2024**, or **$15,474 per person**, **18.0 percent of GDP**. That is
 national expenditure, not just insurer revenue or federal
 spending.[^spending]
@@ -99,67 +110,64 @@ trillion total, $15,474 per person, and 18.0 percent of
 GDP.](healthcare-spending.svg "Source: CMS National Health Expenditure Accounts, calendar year 2024. These are three descriptions of the same spending, not amounts to add together.")
 
 The Commonwealth Fund's *Mirror, Mirror 2024* ranked the United States
-last overall among ten high-income countries, across access, care
+last overall among ten high-income countries across access, care
 processes, administrative efficiency, equity, and outcomes. We did
 relatively well on care processes and poorly on most of the
-rest.[^mirror] A ranking isn't a complete explanation. Country
-selection, measures, and weighting matter, and population health also
-reflects housing, inequality, violence, and diet. But spending this
-much while leaving this many obstacles to care should make us question
-the design.
+rest.[^mirror] Housing, inequality, violence, and diet all affect
+population health too, but spending this much while leaving this many
+obstacles to care should make us question the design.
 
-To be fair, not every U.S. outcome is getting worse every year. CDC
+Not every U.S. outcome is getting worse every year. CDC
 reports life expectancy rose from 78.4 years in 2023 to 79.0 in
-2024.[^mortality] That is welcome. But there are many factors and it
-does not appear that this is a return to our historical trend of
-increasing life expectancy. Nor does it mean we're doing well compared
-to peer countries---we're not.[^hst] It's also worth noting that life
-expectancy is not the same as quality life years.[^WHOGHOHALE]
-Although those numbers also seem to show us well behind peer
-countries, with our averages showing fluctuation, but no real
-sustained growth in the last 20 years.
+2024.[^mortality] That is welcome, but it doesn't look like a return to
+our historical trend of increasing life expectancy. Nor does it mean
+we're doing well compared to peer countries---we're not.[^hst] Life
+expectancy also isn't the same as *healthy* life expectancy.[^WHOGHOHALE]
+Those numbers show us well behind peer countries too, bouncing around
+with no real sustained growth in the last 20 years.
 
 ### Delayed care moves the burden downstream
 
-When an appointment, prescription, or follow-up feels unaffordable, people
-postpone it. The need doesn't go away with the bill. A manageable condition
-worsens until urgent treatment is unavoidable.
+When an appointment, prescription, or follow-up feels unaffordable,
+people postpone it. The need doesn't go away just because the bill was
+postponed. A manageable condition worsens until urgent treatment is
+unavoidable.
 
 For people with diabetes, heart failure, or chronic lung disease,
-reliable monitoring, medication, and continuing care can head off
-deterioration. AHRQ uses "potentially preventable" hospitalizations
-for these conditions as a way to examine access to outpatient
-care. The word "potentially" matters: it doesn't mean every admission
-could have been avoided or that patients are to blame.[^preventable]
-The case is for supporting chronic care throughout an illness instead
-of repeatedly paying to rescue people after a crisis.
+among others, reliable monitoring, medication, and continuing care can
+head off deterioration. AHRQ uses "potentially preventable"
+hospitalizations for these conditions as a way to examine access to
+outpatient care. Not every one of those admissions could have been
+avoided,[^preventable] but we should be supporting chronic care
+throughout an illness instead of repeatedly paying to rescue people
+after a crisis.
 
 We should expect more routine chronic care once people can finally get
 it.  The reduction we want is in avoidable complications and the
 emergency or intensive treatment they cause. Living well with a
-chronic condition takes years of continuing care; success means
-supporting it consistently, not pretending the condition is gone.
+chronic condition takes years of continuing care.
 
 ![Two conceptual pathways: financial barriers and weak primary care
 can contribute to delayed management and avoidable crises; universal
 affordable coverage with funded primary care supports earlier
 assessment and continuing management, with the aim of reducing
-avoidable deterioration.](healthcare-before-crisis.svg "A proposed shift in the timing of care, not a forecast of how much hospital use would fall. Prevention and continuing care cannot eliminate every illness, emergency, or need for intensive treatment.")
+avoidable deterioration.](healthcare-before-crisis.svg "A proposed
+shift in the timing of care, not a forecast of how much hospital use
+would fall. Prevention and continuing care cannot eliminate every
+illness, emergency, or need for intensive treatment.")
 
 ### Care can disappear while coverage remains
 
-A hospital closure is more than a line on a balance sheet. It can mean
-a longer drive in an emergency, a lost maternity service, or
-clinicians who leave. UNC's Sheps Center tracks rural hospitals that
-closed completely and those that stopped inpatient services but kept
-something else. Those aren't the same, but a building that still holds
-an outpatient clinic can still represent a major loss of local
-capacity.[^closures]
+When a hospital closes, it can mean a longer drive in an emergency, a
+lost maternity service, or clinicians who leave town. UNC's Sheps
+Center tracks rural hospitals that closed completely and those that
+stopped inpatient services but kept something else. Those aren't the
+same, but losing the inpatient beds is a major loss of local capacity
+even if there is still a clinic in the building.[^closures]
 
 Physician shortages are part of it. HRSA's 2025 projections anticipate
 a shortage of 70,610 full-time-equivalent primary care physicians in
-2038. That is a modeled future gap, not a count of missing doctors
-today.[^workforce] Nationally the problem is a mix of poor
+2038.[^workforce] Nationally the problem is a mix of poor
 distribution, an aging workforce, thin primary care capacity, and
 payment that doesn't reliably support what communities need. Closing a
 hospital may sometimes be a reasonable reorganization. Keeping every
@@ -172,28 +180,31 @@ Large healthcare companies can post big earnings while communities
 lose services. UnitedHealth Group reported $447.6 billion in revenue
 and $19.0 billion in operating earnings for 2025. That group includes
 both insurance and Optum, so those aren't pure insurance
-profits.[^earnings] Revenue isn't profit, and one good year doesn't
-prove insurer profits rise forever. The problem is the incentive: a
-company can improve its results without making care more accessible or
-anyone healthier.
+profits.[^earnings] The problem is the incentive: a company can improve
+its results without making care more accessible or anyone healthier.
+Increasingly integrated groups like UnitedHealth can also steer business
+to their own subsidiaries, shifting where the profits appear so that the
+insurance unit looks less profitable while other units make large
+profits.
 
 Some insurance functions are useful. Claims processing, fraud
 prevention, and evidence-based coverage decisions don't become
 unnecessary just because the financing is public. But patients
 shouldn't depend on whether denying, delaying, or complicating their
 treatment helps someone else's bottom line. A 2022 HHS Inspector
-General study found some Medicare Advantage prior-authorization
-denials met Medicare coverage rules.[^denials] This demonstrates some
-difference between the government plan and the commercial for-profit
-plan.
+General study found that 13 percent of the Medicare Advantage
+prior-authorization denials it reviewed met Medicare coverage
+rules.[^denials] In other words, private plans were refusing care that
+the government plan would likely have covered.
 
 Existing protections have limits. The Affordable Care Act's
 medical-loss-ratio rules generally require covered insurers to spend
 at least 80 or 85 percent of premium revenue on medical care and
 quality improvement, depending on the market, with the rest going to
-administration and profit. That constrains some spending. It doesn't
+administration and profit. That constrains some spending, but it doesn't
 guarantee affordable prices, adequate networks, or timely
-appointments.[^mlr]
+appointments.[^mlr] Nor does it address the vertically integrated
+corporations discussed above.
 
 ## Alternatives Other Countries Use
 
@@ -219,14 +230,14 @@ Universal healthcare is a goal, not a single design:
 | England | Tax-funded NHS services, generally free at the point of use with statutory exceptions | Access depends on budgets, staffing, and service capacity as well as the absence of an insurance bill. |
 | Germany | Statutory insurance funds alongside a private-insurance system, within a regulated framework | Multiple insurers can coexist with broadly shared rules; regulation and payment design matter. |
 
-These are, of course, simplified descriptions, not complete accounts
-of each country's system.[^canada][^nhs][^germany]
+Each of these systems has a lot more to it than one row in a
+table.[^canada][^nhs][^germany]
 
 No arrangement eliminates scarcity. Public systems can have waiting
 lists and multi-payer systems stay complicated. But Americans already
 wait too, for authorization, a network appointment, or enough
-money. Compare the barriers that actually exist, not an imperfect
-public system against an imaginary private one.
+money. Compare the barriers that actually exist, and count the whole cost
+to everyone involved.
 
 ## Potential Solutions
 
@@ -234,16 +245,18 @@ public system against an imaginary private one.
 
 The Medicare for All bill Sanders, Jayapal, and Dingell introduced in
 2025 is a concrete starting point: comprehensive public insurance with
-benefits beyond traditional Medicare and broad provider choice. It is
-proposed legislation, not a program available today.[^mfa] This is a
-positive direction.  Eligibility should follow the person, not their
-employer, income category, or skill at navigating enrollment
-paperwork. Essential coverage should include primary and specialist
-care, hospital treatment, mental health, prescriptions, and meaningful
-dental, vision, and hearing benefits. Long-term services and supports
-need explicit treatment too. A policy shouldn't call itself
-comprehensive and leave families to discover that their largest
-potential expense sits outside the system.
+benefits beyond traditional Medicare and broad provider choice.[^mfa]
+Sadly, it never made it out of the Senate Finance Committee, but
+Sanders and Wyden have announced plans to pursue it again in the next
+Congress.[^mfa2027] This is a positive direction.  Eligibility should
+follow the person, not their employer, income category, or skill at
+navigating enrollment paperwork. Essential coverage should include
+primary and specialist care, hospital treatment, mental health,
+prescriptions, and meaningful dental, vision, and hearing
+benefits. Long-term services and supports need explicit treatment
+too. A policy shouldn't call itself comprehensive and leave families
+to discover that their largest potential expense sits outside the
+system.
 
 Public insurance doesn't make every doctor a government
 employee. Financing and delivering care are separate decisions. The
@@ -259,20 +272,19 @@ has cut off their eligibility. It makes a regular care relationship
 and follow-up financially feasible. Universal enrollment and a
 comprehensive benefit go together, since being enrolled in a plan with
 unaffordable cost sharing can still leave care out of reach. While
-Medicare reimbursements are arguably too low for primary care, that
-is an addressable problem and the elimination of an entire layer of
-insurance billing infrastructure at every medical provider should
-provide some modest increase in actual provider profit even before
-reimbursement changes.
+Medicare reimbursements are arguably too low for primary care, that is
+a fixable problem, and eliminating an entire layer of insurance
+billing infrastructure at every medical provider should leave
+providers somewhat better off even before reimbursement rates change.
 
 The Oregon Health Insurance Experiment found that gaining Medicaid
 increased use of primary and preventive care and reduced financial
-strain. It studied a particular expansion, not Medicare for All, but
-it supports the basic point that removing financial barriers changes
-whether people get care.[^coverageaccess] The goal is appropriate use
-of primary care, not fewer encounters with medicine at any cost. Newly
-covered patients may need deferred exams and referrals, and seeing
-more of them at first means unmet needs are being addressed.
+strain. It was one state's Medicaid expansion rather than Medicare for
+All, but removing financial barriers clearly changes whether people
+get care.[^coverageaccess] The goal is appropriate use of primary
+care, not fewer encounters with medicine at any cost. Newly covered
+patients may need deferred exams and referrals, and seeing more of
+them at first means unmet needs are being addressed.
 
 ### Fund primary care for the work we need it to do
 
@@ -291,12 +303,15 @@ greater medical and social needs has the resources to do it. Access
 and quality safeguards are essential so prospective payment doesn't
 become one more incentive to withhold care. This is an investment in
 keeping people healthier, and it shouldn't have to promise a quick
-financial return to some individual payer. Risk-adjustment requires
-thoughtful implementation to avoid the current prevalent schemes
-to assess patients as having fictitious ailments to increase
-reimbursement. That drains resources from where they're needed as
-well as putting patients at risk by having false diagnoses in
-their records.
+financial return to some individual payer. Risk adjustment has to be
+designed carefully to stop the now common schemes that record patients
+as having fictitious ailments to increase reimbursement. That drains
+resources from where they're needed and puts patients at risk by
+putting false diagnoses in their records. As an aside, we also need to
+do some serious work on how medical records are created and
+maintained.  There are ample stories of incorrect information winding
+up in medical records, for a variety of reasons, and being nearly
+impossible for anyone to correct in a meaningful way.
 
 ### Give people a credible alternative to the emergency room
 
@@ -305,24 +320,26 @@ them. Reducing avoidable demand means timely appointments, urgent
 advice, after-hours options, and continuing treatment, not
 discouraging frightened or seriously ill people from seeking help.
 
-Coverage alone doesn't guarantee fewer emergency visits. The Oregon
-experiment found Medicaid coverage increased emergency-department use
-during the study, even as other care increased. Affordable care
-releases unmet demand; it doesn't automatically substitute primary
-care for emergency care.[^oregon] The stronger claim is that
-**universal coverage combined with properly funded, accessible primary
-care** lets us manage more needs earlier and reduce avoidable crises
-over time. Measure it through access, continuity, outcomes, and
-potentially preventable emergency visits and admissions.
+Coverage alone won't reduce emergency visits. The Oregon experiment
+found Medicaid coverage increased emergency-department use during the
+study, even as other care increased. Affordable care releases unmet
+demand; it doesn't automatically substitute primary care for emergency
+care.[^oregon] It takes **universal coverage combined with properly
+funded, accessible primary care** to manage more needs earlier and
+reduce avoidable crises over time. We should measure that through
+access, continuity, outcomes, and potentially preventable emergency
+visits and admissions.
 
 ### Coverage must come with capacity
 
 ![Four responsibilities for a better healthcare system: universal
 coverage, affordable care, available clinicians and facilities, and
-accountable administration.](coverage-and-care.svg "Proposed design priorities. Coverage is necessary, but a benefit cannot deliver care without clinicians, facilities, and workable administration.")
+accountable administration.](coverage-and-care.svg "Proposed design
+priorities. Coverage is necessary, but a benefit cannot deliver care
+without clinicians, facilities, and workable administration.")
 
 Changing the payer while leaving delivery underfunded would repeat an old
-mistake. I would pair universal coverage with:
+mistake. We need to pair universal coverage with:
 
 - A primary care payment structure that funds prevention, continuity,
   team-based chronic care, and time for complicated patients.
@@ -340,7 +357,7 @@ mistake. I would pair universal coverage with:
 These are design requirements, not automatic consequences of single-payer
 insurance. They need funding, administration, and public evaluation.
 
-### Pay for it honestly
+### Assess the costs honestly
 
 Medicare for All moves a lot of spending onto public budgets. That
 alone doesn't tell us whether the country spends more overall, because
@@ -353,27 +370,26 @@ compensation adjusts.
 CBO's 2020 analysis of illustrative single-payer designs found
 national spending could fall or rise depending on payment rates, cost
 sharing, and benefits, and warned that demand could outrun
-supply. Those weren't a score of the 2025 bill, and nobody should
-reuse the dollar figures as guaranteed savings.[^cbo] Administrative
-simplification and bargaining power are real opportunities. Newly
-affordable treatment raises demand. Cutting provider payments too fast
-can undermine the clinics and hospitals the reform is meant to
-protect. All three belong in the same discussion. Not every preventive
-service reduces lifetime spending either, and people who live longer
-still need care, so the financial case should identify avoidable costs
-realistically.
+supply.[^cbo] Administrative simplification and bargaining power are
+real opportunities. Newly affordable treatment raises demand. Cutting
+provider payments too fast can undermine the clinics and hospitals the
+reform is meant to protect. Not every preventive service reduces
+lifetime spending either, and people who live longer still need care.
+None of that accounting includes the benefits of a healthier
+population over time.  Those may accrue slowly, but having people
+contribute to society and the economy rather than need constant care
+is a windfall.
 
 ### Plan the transition around patients
 
 A workable transition preserves treatment relationships, keeps
 hospitals financially stable, and moves enrollment and payment in
 tested stages. People who work in insurance administration deserve
-retraining and income support; their livelihoods are not an accounting
-adjustment. We will need published milestones, independent financial
-review, and measures of real access: whether people have a regular
-primary care team, appointment waits, travel distances, continuity,
-potentially avoidable emergency visits and hospitalizations, financial
-hardship, and disparities. Public administration should face the same
+retraining and income support. We will need oversight of the transition
+and measures of real access: whether people have a regular primary care
+team, appointment waits, care availability, continuity, potentially
+avoidable emergency visits and hospitalizations, financial hardship,
+and disparities. Public administration should face the same
 transparency we demand of private administration.
 
 None of this happens easily. A financing structure that serves
@@ -390,7 +406,7 @@ not around your bargaining position when you're sick. The first
 question should be how to help people stay healthier and live well
 with chronic illness. When serious treatment is needed, it should be
 there. A system that repeatedly pays for rescue while neglecting the
-care that could prevent some crises has its priorities backward. We
+care that could prevent the crisis has its priorities backward. We
 don't need a perfect system. We need to stop treating the failures in
 other systems as a reason to accept failures in our own, and start
 funding healthcare as deliberately as we fund sick care.
@@ -398,6 +414,7 @@ funding healthcare as deliberately as we fund sick care.
 ## References and Further Reading
 
 [^history]: CMS, [History](https://www.cms.gov/about-cms/who-we-are/history), including the creation of Medicare and Medicaid in 1965.
+[^study]: Woolhandler, S., & Himmelstein, D. U. (2014). [Administrative work consumes one-sixth of U.S. physicians' working hours and lowers their career satisfaction.](https://doi.org/10.2190/HS.44.4.a) International Journal of Health Services, 44(4), 635–642.
 [^spending]: CMS, [NHE Fact Sheet](https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet), calendar year 2024 expenditures.
 [^mirror]: Commonwealth Fund, [Mirror, Mirror 2024: A Portrait of the Failing U.S. Health System](https://www.commonwealthfund.org/publications/fund-reports/2024/sep/mirror-mirror-2024), September 19, 2024. A comparison of ten selected countries, not a worldwide ranking.
 [^mortality]: CDC/NCHS, [Mortality in the United States, 2024](https://www.cdc.gov/nchs/products/databriefs/db548.htm), Data Brief 548, January 2026.
@@ -413,7 +430,8 @@ funding healthcare as deliberately as we fund sick care.
 [^canada]: Health Canada, [About Canada's Health Care System](https://www.canada.ca/en/health-canada/services/canada-health-care-system.html).
 [^nhs]: UK Department of Health and Social Care, [Handbook to the NHS Constitution for England](https://www.gov.uk/government/publications/supplements-to-the-nhs-constitution-for-england/the-handbook-to-the-nhs-constitution-for-england).
 [^germany]: German Federal Ministry of Health, [Statutory Health Insurance](https://www.bundesgesundheitsministerium.de/en/themen/krankenversicherung/online-ratgeber-krankenversicherung/krankenversicherung/statutory-health-insurance-shi).
-[^mfa]: Senator Bernie Sanders's office, [Sanders, Jayapal, Dingell, Hundreds of Health Care Workers Introduce Medicare for All](https://www.sanders.senate.gov/press-releases/news-sanders-jayapal-dingell-hundreds-of-health-care-workers-introduce-medicare-for-all/), April 29, 2025. Sponsor's explanation of proposed legislation; projected benefits require independent assessment.
+[^mfa]: Senator Bernie Sanders's office, [Sanders, Jayapal, Dingell, Hundreds of Health Care Workers Introduce Medicare for All](https://www.sanders.senate.gov/press-releases/news-sanders-jayapal-dingell-hundreds-of-health-care-workers-introduce-medicare-for-all/), April 29, 2025.
+[^mfa2027]: Chief Healthcare Executive, [Pushing Medicare for All in 2027: What's next](https://www.chiefhealthcareexecutive.com/view/pushing-medicare-for-all-in-2027-what-s-next), December 2026.
 [^cbo]: CBO, [How CBO Analyzes Proposals for a Single-Payer Health Care System](https://www.cbo.gov/publication/56898), December 10, 2020, with links to design analysis and working papers. Illustrative options, not a score of today's legislation.
 [^primarycare]: AHRQ/PSNet, [Primary Care and Patient Safety: Opportunities at the Interface](https://psnet.ahrq.gov/perspective/primary-care-and-patient-safety-opportunities-interface), on a usual source of care, prevention, and chronic disease management.
 [^preventable]: Audrey J. Weiss and H. Joanna Jiang, AHRQ, [Geographic Variation in Potentially Preventable Inpatient Stays for Chronic Health Conditions, 2016](https://hcup-us.ahrq.gov/reports/statbriefs/sb264-Chronic-Condition-Preventable-Hospitalizations-2016.jsp), Statistical Brief 264, September 2020. Historical analysis using prevention quality indicators; not proof that any individual hospitalization was avoidable.
