@@ -1,5 +1,6 @@
 +++
 date = '2026-10-11T20:59:14-04:00'
+lastmod = '2026-10-14T00:45:00-04:00'
 title = 'The Supreme Court'
 description = 'Nine justices, staggered eighteen-year terms, and enforceable ethical standards'
 categories = ['public-policy']
@@ -19,7 +20,7 @@ We have too often treated those goals as opposites. Accountability gets
 described as an attack on independence, and lifetime tenure gets treated as
 proof of it. Neither of those is true.
 
-We should keep the current nine justice size of the bench, establish
+We should keep the bench at nine justices, establish
 staggered eighteen-year terms with one scheduled appointment every two
 years, and create enforceable ethics oversight. None of that ends
 disagreement about constitutional interpretation. It would make the
@@ -82,9 +83,8 @@ election-year timetable.[^hearing]
 
 Both parties escalated. Senate Democrats lowered the cloture threshold
 for lower-court nominees in 2013, and Republicans extended the change
-to Supreme Court nominees in 2017.[^senate] The decisions, contexts,
-and consequences weren't the same, and I won't pretend they were. But
-the pattern is plain: procedural restraints weaken when a majority
+to Supreme Court nominees in 2017.[^senate] The pattern
+is plain: procedural restraints weaken when a majority
 sees an immediate benefit in discarding them.
 
 The Constitution sets no confirmation deadline, so any reform has to
@@ -98,19 +98,16 @@ relationships have raised legitimate questions about how the justices
 manage conflicts. In December 2024 the Senate Judiciary Committee's
 Democratic majority staff issued an investigative report criticizing
 disclosure and recusal practices and calling for enforceable
-rules.[^investigation] That is an investigative and partisan source,
-not a court judgment on every alleged violation, and it should be read
-alongside the underlying evidence and the responses. Still, the public
-shouldn't have to rely only on a justice's own assurance.
+rules.[^investigation] It was one party's report,
+but the public shouldn't have to rely on a justice's own assurance.
 
 Justice Clarence Thomas's travel financed by Harlan Crow is one
 example.  Associated Press reporting in June 2024 described additional
 trips identified by Senate investigators. Thomas defended his
 disclosure practice on the basis of advice that hospitality from close
-friends didn't need to be reported.[^thomas] That is a dispute about
-disclosure obligations. It doesn't show that a vote was purchased. It
-does show why independent evaluation is more credible than leaving the
-dispute to the person involved. At the **very** least several of the
+friends didn't need to be reported.[^thomas] Nobody has shown that
+a vote was purchased, but the person involved shouldn't be the one deciding
+whether the disclosure rules were followed. At the **very** least several of the
 justices have catastrophically failed to avoid *the appearance of
 impropriety* which is a standard to which many other officials are
 held and which should be the bare minimum for the country's highest
@@ -128,7 +125,7 @@ impartiality, political activity, outside activities, and
 recusal.[^code] The weakness is accountability. The code creates no
 independent complaint-and-adjudication process, and a rule that
 depends on each justice's own assessment is thin comfort when that
-judgement is the thing in dispute.
+judgment is the thing in dispute.
 
 Federal law already covers disqualification. Section 455 of Title 28
 applies to justices as well as other federal judges, including
@@ -184,7 +181,7 @@ the process itself be reviewed?
 ### Nine seats, one regular appointment every two years
 
 Establishing nine active seats with fixed, staggered eighteen-year
-terms is a well thought out proposal that should be enacted. In the
+terms is a well-thought-out proposal that should be enacted. In the
 mature system one term would end every two years, so a president
 serving a full four-year term would ordinarily make two nominations,
 subject to confirmation.[^terms]
@@ -201,8 +198,8 @@ and avoid post-Court arrangements that let a justice's next employer
 create conflicts in the final years. With a functional retirement
 system that I believe already exists, even significant restrictions on
 post-term employment should not be constraining after an 18-year
-term. A judicial appointment should carry a lifetime benefit, it
-need not be a path to extreme wealth.
+term. A judicial appointment should carry a lifetime benefit, but
+it need not be a path to extreme wealth.
 
 ### Make the difficult details explicit
 
@@ -223,10 +220,8 @@ need not be a path to extreme wealth.
   results.
 
 There is a tradeoff. Filling an early vacancy still gives a president
-an extra nomination, even if the long-run schedule is unchanged. No
-honest proposal can promise that unexpected deaths stop
-mattering. This particular situation is no worse than the current
-status quo.
+an extra nomination, even if the long-run schedule is unchanged. Unexpected
+deaths will still matter, but no more than they do now.
 
 For confirmation obstruction we need an amendment specifying an
 enforceable decision process while keeping a real Senate role. Silence
