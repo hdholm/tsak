@@ -1,5 +1,6 @@
 +++
 date = '2026-10-11T20:59:14-04:00'
+lsatmod = '2026-10-14T12:45:00-04:00'
 title = 'Economic Policy'
 description = 'Competition, public guardrails, and the limits of an economy organized around extraction'
 categories = ['public-policy']
