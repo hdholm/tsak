@@ -42,8 +42,8 @@ won't go into them here.
 
 Clevis is packaged for most Linux distributions. Tang has been ported
 to a somewhat wider range of systems. It would be nice if someone
-would port clevis to more platforms, but that person isn't me. The
-practical question is where the Tang server should live. A docker
+would port Clevis to more platforms, but that person isn't me. The
+practical question is where the Tang server should live. A Docker
 container image is available, although running Tang on a VM that
 itself needs unlocking has obvious drawbacks. A Raspberry Pi in a
 corner is [another common
@@ -52,7 +52,7 @@ although I am not sure how well supported that port is today.
 
 ## On an OPNsense firewall (os-tang)
 
-If you run an [OPNsense](https://opnsense.org/) firewall, it can make a good tang host.
+If you run an [OPNsense](https://opnsense.org/) firewall, it can make a good Tang host.
 If the firewall is down, it matters less that the systems behind it can reboot
 unattended, as someone will need to intervene on the firewall anyway. That
 was the trade-off I found most reasonable.
@@ -65,8 +65,8 @@ plugin](https://github.com/hdholm/plugins/tree/tang/security/tang) for
 OPNsense that manages the Tang server, exposes some configuration, and
 provides very simple key management. The keys are replicated to
 high-availability peer firewalls, so if your firewalls are redundant,
-your Tang server is automatically redundant too. This is not perhaps
-the "best" way to run multiple tang servers but it is simple and
+your Tang server is automatically redundant too. This is perhaps not
+the "best" way to run multiple Tang servers but it is simple and
 effective.
 
 Tang can support more elaborate arrangements, such as requiring any
