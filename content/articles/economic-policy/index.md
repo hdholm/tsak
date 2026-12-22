@@ -29,8 +29,8 @@ worker bargaining power, consumer protection, and limits on turning wealth
 into political control.** Profit can be a reward for serving people. It
 shouldn't be an excuse for exploiting their lack of alternatives.
 
-And let's be honest with our terms.  A competitive, capitalist economy
-strongly regulated is not socialism and it's not communism.  Protecting the
+And let's be honest with our terms.  A strongly regulated, competitive,
+capitalist economy is not socialism and it's not communism.  Protecting the
 vulnerable and restricting people's basest behaviors does not change the
 basic economic system.
 
@@ -47,7 +47,7 @@ Robert Reich makes this point forcefully: the so-called free market depends
 on laws and rules, and powerful actors can influence those rules to
 reinforce their position.[^reich] That undercuts the simple choice between
 "the market" and "government interference." There is already government in
-the market. The real questions are whether its rules are justified, whose
+the market. The questions are whether its rules are justified, whose
 opportunities they protect, and whether the public can change them. None of
 this means success is politically manufactured. People innovate and take
 risks. They do it on a playing field somebody has defined.
@@ -57,7 +57,7 @@ risks. They do it on a playing field somebody has defined.
 Businesses don't always prefer competitive markets. A firm may compete hard
 until it has a protected position, then work to make competition harder. The
 Sherman Act of 1890 and the later Clayton and Federal Trade Commission Acts
-were an answer: constrain restraints of trade, anticompetitive conduct, and
+were an answer to that: constrain restraints of trade, anticompetitive conduct, and
 mergers that threaten competition.[^antitrust]
 
 Scale can bring real benefits: lower unit costs, better logistics, serious
@@ -114,25 +114,24 @@ must reach customers through one platform, being formally independent
 doesn't mean negotiating as an equal.
 
 This doesn't mean a large organization, a high price, or even a
-monopoly position is automatically unlawful under U.S.  antitrust
+monopoly position is automatically unlawful under U.S. antitrust
 law. The FTC distinguishes monopoly power gained through superior
 products or business acumen from power obtained or kept through
-exclusionary conduct.[^monopoly] Harmful concentrations need
-a new policy response when current law allows antisocial behavior.
+exclusionary conduct.[^monopoly] When current law allows the
+antisocial behavior, we need to change the law.
 
 ### Cory Doctorow describes the loss of exit
 
 Cory Doctorow's account of **enshittification** describes a platform
 pattern: attract users, build dependence, reshape the deal for
 business customers, then extract more of the value for the
-platform.[^doctorow] The force of the idea is the analysis of power,
-not just the word. A service can get worse and stay profitable if
+platform.[^doctorow] It's a great word, but the important part is the analysis of power.  A service can get worse and stay profitable if
 customers can't leave without losing contacts, audiences, purchased
-media, or access to a market. I provide a description of a concrete
+media, or access to a market. I describe a concrete
 case in [Gmail Enshittification](../gmail-enshittification/), where
 Google is removing features that I, and other people with their own
 domains, have long depended on. Google's near monopoly position and
-customer lock-in in the space makes it easy for them to remove
+customer lock-in in the space make it easy for them to remove
 services while raising costs without significant fear of lost
 business.
 
@@ -142,9 +141,9 @@ one.[^interop] That principle extends well beyond social
 media. Repairable equipment, transferable records, transparent
 contracts, and the ability to use another supplier all strengthen a
 customer's real options. Email interoperability allows people to leave
-Gmail when the service gets worse. The fact they are now limiting
-interoperability with other domain providers is arguably just
-rent-seeking behavior.
+Gmail when the service gets worse. That Google is now limiting
+interoperability with other domain providers is just
+rent-seeking.
 
 ### Economic power can buy protection for economic power
 
@@ -180,7 +179,7 @@ to every supplier. A fair labor rule keeps responsible employers from
 being undercut by abusive ones. An interoperability requirement lets a
 newcomer offer a service without rebuilding a whole network.
 
-These interventions need evidence and proportion. A rule with enormous
+These rules need to be proportionate. A rule with enormous
 fixed costs can protect the biggest firms by making entry harder. A
 consumer protection nobody can enforce accomplishes little. The goal
 isn't regulation measured by pages. It is a market where competing and
@@ -197,17 +196,14 @@ universal-service obligations may be the better tool. The [healthcare
 article](../healthcare/) makes this concrete: universal public
 insurance can coexist with many kinds of providers, and the fact that
 a market can organize one part of a service doesn't settle how to
-finance the whole public obligation. Similarly, utility competition
-among providers in the gas and electric industries along with
-regulated monopolies for distribution can be beneficial. Having
-multiple duplicative, expensive distribution networks provides little
-benefit to anyone, but increases costs. Careful thought to
-first-principles is required though. For example a government enforced
-monopoly for "cable" providers for a geographic area can prevent
-expensive duplication, but if the monopolist is not required to
-provide access to that infrastructure to other providers the monopolist
-will almost certainly extract fees much higher than they would if
-competition was enforced.
+finance the whole public obligation. Similarly, gas and electric
+service can work well with competing suppliers on top of a regulated
+monopoly for distribution. Building multiple distribution networks
+increases costs and benefits nobody. It takes some thinking from first
+principles, though.  A government-enforced "cable" monopoly for an area
+prevents expensive duplication, but if the monopolist isn't required to
+give other providers access to that infrastructure, it will charge much
+more than it could if it had competition.
 
 ## Potential Solutions
 
@@ -220,8 +216,7 @@ deals that may substantially lessen competition or tend to create monopoly.
 Waiting until every consequence can be measured can mean waiting until the
 rival is gone.[^mergers]
 
-Enforcement still needs a theory of harm, evidence, and due process. Size
-alone is not an analysis, and a claim of efficiency shouldn't excuse a
+Size alone isn't enough to justify action, but a claim of efficiency shouldn't excuse a
 structure that gives one company control of a whole market. Remedies should
 match the problem. Sometimes banning a practice is enough. Sometimes a
 dominant firm keeps evading behavioral conditions and structural separation
@@ -238,7 +233,7 @@ contract suggests. Interoperability has to protect security and
 privacy too; giving buyers a choice shouldn't mean handing every other
 buyer's information to unaccountable third parties.[^interop]
 
-The test is simple: can a person or business change providers without
+Can a person or business change providers without
 paying an unreasonable penalty in lost relationships, records,
 purchases, or working equipment?
 
@@ -249,7 +244,7 @@ safeguard. We need to defend collective bargaining, enforce wage and
 safety rules, and address practices that needlessly restrict job
 mobility. Smaller suppliers need fair access to customers as well. A
 platform that runs a marketplace while competing with the businesses
-on it almost certainly has a conflict that is harmful. Transparency,
+on it almost certainly has a harmful conflict of interest. Transparency,
 nondiscrimination, or separation may be justified depending on the
 market.[^warren] Nobody is owed a profit. But dependence shouldn't
 become a license to impose terms the other side can't refuse.
@@ -261,20 +256,20 @@ leaves workers uninsured, or hands long-term risk to the public. That
 is cost shifting, however good the accounts look. We must strengthen
 liability, environmental standards, consumer protection, and financial
 safeguards so businesses carry a fairer share of the risks they
-create. Walmart should not be able to escape the costs of providing
-medical coverage to their employees simply because they're the only
+create. Walmart should not be able to escape the cost of providing
+medical coverage to its employees simply because it's the only
 real employer in an area.
 
 Taxes should support the public foundations of enterprise, meaning
 education, infrastructure, courts, research, and basic security, among
-others without letting the most powerful actors escape obligations
+others, without letting the most powerful actors escape obligations
 that ordinary households and smaller firms carry. There are tradeoffs
-to every method of funding services, but fairness, transparency and
-competition should be forefront.  Opportunities for rent-seeking
+to every method of funding services, but fairness, transparency, and
+competition should be at the forefront.  Opportunities for rent-seeking
 should be minimized. [Healthcare]({{< relref healthcare >}}) is an
-example where eliminating most of the health insurance industry can
-likely improve the system for all the participants while eliminating
-or vastly reducing the costs now extracted as insurance profits.
+example where removing most of the health insurance industry would likely
+improve the system for everyone else in it while vastly reducing the money
+now extracted as insurance profits.
 
 ### Break the political feedback loop
 
@@ -309,7 +304,7 @@ can explain behavior. It shouldn't be the principle by which we decide
 whether that behavior deserves society's protection.
 
 Lastly, let us not confuse economic well-being with well-being in
-general.  Money can measurable improve one's life.  But there is
+general.  Money can measurably improve one's life.  But there is
 abundant evidence that it does not produce happiness or a long, healthy
 life by itself.  Moreover, a society with deep economic inequality
 suffers even more in terms of real health and happiness. We **must**
@@ -317,7 +312,7 @@ begin to focus more on the real people within our political systems.
 
 ## References and Further Reading
 
-The named authors' arguments are commentary and advocacy, identified as such. Official antitrust explanations distinguish existing law from the policy changes recommended here.
+
 
 [^reich]: Robert Reich, [When Billionaires Talk About Freedom, Watch Your Wallets](https://robertreich.substack.com/p/when-billionaires-talk-about-freedom), April 25, 2022, on market rules and concentrated political power.
 [^guardrails]: Robert Reich, [The Monsters of American Capitalism](https://robertreich.substack.com/p/the-frankenstein-monsters-of-modern), December 23, 2022, on greed, accountability, laws, and norms.
