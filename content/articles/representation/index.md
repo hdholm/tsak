@@ -13,7 +13,7 @@ The United States political system gives the people already in office
 considerable control over who can replace them. They write the
 election rules, and in most cases the party in power draws the
 electoral districts. Money is needed to run political campaigns
-(see [money in politics](../money-in-politics/)), most prominently to market
+(see [money in politics]({{< relref "money-in-politics" >}})), most prominently to market
 the candidate and their positions. For many reasons, the incumbent has advantages in raising
 money and generating free publicity. We then act surprised when the
 resulting legislature is difficult to dislodge. Senator Chuck Grassley
@@ -337,7 +337,7 @@ resistance. It does **not** make their preferred rules appropriate for
 the rest of us.
 
 The same insiders-write-the-rules problem shows up elsewhere. Campaign
-spending is covered in [money in politics](../money-in-politics/), the
+spending is covered in [money in politics]({{< relref "money-in-politics" >}})), the
 Supreme Court's appointment and ethics rules in [the Supreme
 Court](../supreme-court/), and the economic version of it in [economic
 policy](../economic-policy/). Healthcare is a good test case of why a
