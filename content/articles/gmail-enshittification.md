@@ -1,5 +1,6 @@
 +++
 date = '2026-09-06T01:35:21-04:00'
+lastmod = '2026-10-07T11:11:08-04:00'
 title = 'Gmail Enshittification'
 description = 'Why Google removing POP fetching and send-as from Gmail breaks email for people who use their own domains.'
 aliases = ['/articles/gmail-enshitification/']
@@ -32,35 +33,39 @@ domain receives.
 
 ## They made it worse
 
-Google [announced](https://support.google.com/mail/answer/16604719) it was
-removing the POP fetching service. You can still forward mail to your Gmail
-account, but that has all the problems described above. That led me to write
+Google [announced](https://support.google.com/mail/answer/16604719) it
+was removing the POP fetching service. You can still forward mail to
+your Gmail account, but that has all the problems described
+above. That led me to write
 [gmailSender](https://github.com/hdholm/gmailSender), which uses the
 [Gmail API](https://developers.google.com/workspace/gmail/api/reference/rest/v1/users.messages/import)
 to insert mail directly into your account from a domain server. It is
-described in [Forwarding to Gmail via API]({{< relref "forwarding-to-gmail-via-api" >}}).
-It can be fairly involved to set up. I have tried to make the README clear, but
-it still takes some technical knowledge to get gmailSender working for a given
-domain.
+described in [Forwarding to Gmail via API]({{< relref
+"forwarding-to-gmail-via-api" >}}).  It can be fairly involved to set
+up. I have tried to make the README clear, but it still takes some
+technical knowledge to get gmailSender working for a given domain.
 
 ## They really made it worse
 
-It has become apparent that [Gmail intends](https://support.google.com/mail/answer/17101213),
-as of 2027 to remove not only POP fetching but also the send-as ability. You
-will no longer be able to use Gmail to reply to mail received at another domain
-*as* that domain. Your mail will come from Gmail, and unless you use a gmail.com
-address or host all your domain's mail on Google, you will break SPF, DKIM, and
-DMARC alignment.
+It has become apparent that [Gmail
+intends](https://support.google.com/mail/answer/17101213), as of 2027,
+to remove not only POP fetching but also the send-as ability. You will
+no longer be able to use Gmail to reply to mail received at another
+domain *as* that domain. Your mail will come from Gmail, and unless
+you use a gmail.com address or host all your domain's mail on Google,
+you will break SPF, DKIM, and DMARC alignment.
 
 ## Why do this?
 
-We can only speculate. The stated reason is that maintaining these services is
-too costly, but it is telling that Google is not providing them even to *paid*
-accounts. So Google believes people will keep paying even as services they have
-relied on for years disappear, which is more or less the definition of
+We can only speculate. The stated reason is that maintaining these
+services is too costly, but it is telling that Google is not providing
+them even to *paid* accounts. So Google believes people will keep
+paying even as services they have relied on for years disappear, which
+is more or less the definition of
 [enshittification](https://us.macmillan.com/books/9780374619329/enshittification/).
-Lock-in is probably also a factor. If your domain and all your mail services
-must be hosted at Google, it is harder to switch providers, and all your email
-is available on Google's servers for its AI training and advertising
-businesses. If you are not paying, you are the product. With Google, even if
-you are paying, you may still be the product.
+Lock-in is probably also a factor. If your domain and all your mail
+services must be hosted at Google, it is harder to switch providers,
+and all your email is available on Google's servers for its AI
+training and advertising businesses. If you are not paying, you are
+the product. With Google, even if you are paying, you may still be the
+product.
