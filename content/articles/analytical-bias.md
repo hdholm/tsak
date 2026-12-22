@@ -1,6 +1,6 @@
 +++
 date = '2026-12-11T14:55:00-05:00'
-lastmod = '2026-11-29T14:52:00-04:00'
+lastmod = '2026-12-11T13:02:00-05:00'
 title = 'Your Mind Plays Favorites: A Field Guide to Analytical Bias'
 description = 'Nine common biases that lead careful thinkers astray, with a real example and a practical habit for each.'
 categories = ['culture']

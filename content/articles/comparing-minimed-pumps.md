@@ -31,9 +31,9 @@ algorithm updates may be available only for the Flex.
   app. The pump itself shows nothing except LED color changes
   indicating the severity of alarms, which must be reviewed and
   cleared on the phone. Needing the phone can be a real problem in
-  some environments. The phone is, as you'd expect, requied for
+  some environments. The phone is, as you'd expect, required for
   infusion set and reservoir changes. I find juggling the phone in
-  addition to all the other necessary items during a chnage pretty
+  addition to all the other necessary items during a change pretty
   inconvenient.
 - **[+] Smaller.** The Flex is somewhat smaller than the 780G, although I find
   the 780G small enough, and in use the Flex does not feel much smaller.
