@@ -1,6 +1,6 @@
 +++
 date = '2026-09-30T23:30:08-04:00'
-lastmod = '2026-11-29T09:32:00-040:00'
+lastmod = '2026-11-29T09:32:08-04:00'
 title = 'Quotes and Aphorisms'
 description = 'A collection of quotes and aphorisms I find myself revisiting, with sources when available.'
 categories = ['culture']
