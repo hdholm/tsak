@@ -1,5 +1,6 @@
 +++
 date = '2026-10-10T08:15:55-04:00'
+lastmod = '2026-12-11T14:10:00-05:00'
 title = 'Representation'
 description = 'Potential improvements to US representative democracy'
 categories = ['public-policy']
@@ -13,7 +14,7 @@ considerable control over who can replace them. They write the
 election rules, and in most cases the party in power draws the
 electoral districts. Money is needed to run political campaigns
 (see [money in politics](../money-in-politics/)), most prominently to market
-the candidate and his or her positions. For many reasons, the incumbent has advantages in raising
+the candidate and their positions. For many reasons, the incumbent has advantages in raising
 money and generating free publicity. We then act surprised when the
 resulting legislature is difficult to dislodge. Senator Chuck Grassley
 (R-IA) has been in office since 1981.  Senator Mitch McConnell (R-KY)
@@ -48,7 +49,7 @@ and a Senate with two members from each state.[^compromise]
 
 That arrangement helped secure agreement in 1787. It is arguably not
 the best arrangement now, if ever. Some of the bargains were
-indefensible even then, notably the three-fifths clause which
+indefensible even then, notably the three-fifths clause, which
 increased slaveholding states' representation by counting people those
 states enslaved but denied any political voice.[^constitution] The
 founders negotiated a government they could get adopted. They did not
@@ -91,7 +92,7 @@ color also makes the losing voters disappear.
 
 World Mapper maps of recent elections show how much the picture
 changes when geography is resized by population.[^maps] They are worth
-comparing before using a mostly red or mostly blue map as evidence of
+a look before using a mostly red or mostly blue map as evidence of
 what Americans want.
 
 ![Hypothetical regions: one has 80 percent of the land but 20 percent
@@ -175,16 +176,16 @@ about 151,000 people per senator to 3.42 million, roughly 23 times as many.
 The key change is not simply that each senator represents more
 people. It is that the disparity between states has grown
 dramatically.
-- In 1790, the most-populous state's senator represented about 12.7
+- In 1790, the most-populous state's senator represented about 11.7
   times as many people as the least-populous state's senator.
 - In 2025, that ratio was about 66.8 to one.
 
 Defenders say this protects small states from large ones. It does so
 by giving the residents of those states very different amounts of
-representation. While small-state residents deserve enforceable rights
-and a voice in government and large states should not be able to
-simply impose their will on small states. They do not need vastly
-greater representation per person to have either. Constitutional
+representation. Small-state residents deserve enforceable rights
+and a voice in government. Large states should not be able to
+simply impose their will on small ones. Neither requires vastly
+greater representation per person. Constitutional
 rights should protect people from an abusive majority wherever they
 live; weighting representation by state boundaries is a poor
 substitute.
@@ -302,8 +303,8 @@ would remain within state boundaries. A state with one House seat
 would still elect one representative. We should also increase the
 House beyond 435 members, another number established by law, to
 improve constituent access and make multi-member districts possible in
-more states.[^housesize] A 600 member house is large to be sure, but
-"only" a 40% increase. Using the 2020 census apportionment populations,
+more states.[^housesize] A 600-member House is large to be sure, but
+"only" a 38% increase. Using the 2020 census apportionment populations,
 the Huntington-Hill method, and a minimum of two seats per state, California
 would get the most seats (71) and Wyoming would have the smallest districts
 (about 289,000 people). The national average would be about 552,000 per
@@ -351,7 +352,7 @@ still blocked.
 [^electors]: National Archives, [Electoral College History](https://www.archives.gov/electoral-college/history).
 [^amendments]: National Archives, [The Constitution: Amendments 11–27](https://www.archives.gov/founding-docs/amendments-11-27), especially Amendments XII, XIV, XV, XVII, XIX, XXIV, and XXVI.
 [^gerry]: Neely Tucker, Library of Congress, [Gerrymandering: The Origin Story](https://blogs.loc.gov/loc/2024/07/gerrymandering-the-origin-story/), July 18, 2024.
-[^maps]: World Mapper, [Cartograms of the 2024 Election Results](https://worldmapper.org/maps/us-presidential-election-2024-results/), These show a historical election, not present-day party support.
+[^maps]: World Mapper, [Cartograms of the 2024 Election Results](https://worldmapper.org/maps/us-presidential-election-2024-results/). These show a historical election, not present-day party support.
 [^population]: U.S. Census Bureau, [2020 Census Apportionment Results Delivered to the President](https://www.census.gov/newsroom/press-releases/2021/2020-census-apportionment-results.html), April 26, 2021. Comparison uses resident population: California 39,538,223; Wyoming 576,851.
 [^census1790]: Iowa Data Center Total Population for the U.S. and all States: 1790-2010. https://www.iowadatacenter.org/datatables/UnitedStates/usstpopulation17902010.pdf
 [^census2025]: U.S. Census Bureau. State Population Totals and Components of Change: 2020–2025. State population estimates. https://www.census.gov/data/tables/time-series/demo/popest/2020s-state-total.html
@@ -360,8 +361,8 @@ still blocked.
 [^nz]: Elections New Zealand, [What Is MMP?](https://elections.nz/democracy-in-nz/what-is-new-zealands-system-of-government/what-is-mmp).
 [^ireland]: Ireland's Electoral Commission, [Ireland's Voting System](https://www.electoralcommission.ie/irelands-voting-system/).
 [^aec]: Australian Electoral Commission, [How the Senate Result Is Determined](https://www.aec.gov.au/voting/counting/senate_count.htm). This documents one specific STV implementation, including quota, surplus transfers, and exhausted ballots.
-[^caucuses]: Unite America [Who Really Elected the Freedom Caucus and The Squad? Hardly Anyone](https://www.uniteamerica.org/articles/who-really-elected-the-freedom-caucus-and-the-squad-hardly-anyone)
-[^alaska]: Unite America [Alaska’s Election System Blunts Political Gamesmanship](https://www.uniteamerica.org/articles/alaskas-election-system-blunts-political-gamesmanship)
+[^caucuses]: Unite America, [Who Really Elected the Freedom Caucus and The Squad? Hardly Anyone](https://www.uniteamerica.org/articles/who-really-elected-the-freedom-caucus-and-the-squad-hardly-anyone)
+[^alaska]: Unite America, [Alaska’s Election System Blunts Political Gamesmanship](https://www.uniteamerica.org/articles/alaskas-election-system-blunts-political-gamesmanship)
 [^research]: Nikhil Garg, Wes Gurnee, David Rothschild, and David Shmoys, [Combatting Gerrymandering with Ranked Choice Voting: An Experimental Analysis of Multi-member Districts in the United States](https://arxiv.org/abs/2107.07083). Research first posted in 2021; the linked record includes revisions.
 [^districtlaw]: [2 U.S.C. § 2c](https://www.law.cornell.edu/uscode/text/2/2c), the statutory single-member district requirement.
 [^elections]: Library of Congress, Constitution Annotated, [Congress and the Elections Clause](https://constitution.congress.gov/browse/essay/artI-S4-C1-3/ALDE_00013640/).
