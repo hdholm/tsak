@@ -41,15 +41,25 @@ my specific desires in a financial application. My initial requirements were:
 ## What It Does Now
 
 BreadSched has grown well past those first requirements, but I have tried to
-keep it layered so that you can use only as much of it as you want. You can
+keep it structured so that common things are easy and complicated things are
+possible but not in your way if you're not using them. You can
 start by answering a few questions in the setup guide, or by keeping your bank
-and credit card accounts straight and importing the history you already have. Then you can see the cash you will have each day
-ahead, based on the scheduled transactions you know are coming. Then budget
-with jars, learn where the money goes from charted reports, and finally plan
-years ahead with mortgages, savings goals, and retirement projections.
+and credit card accounts straight and importing the history you already have.
+Then you can see the cash you will have each day ahead, based on the scheduled
+transactions you know are coming. Then budget with jars and scheduled
+transactions and estimates, learn where the money goes from charted reports,
+and finally plan years ahead with mortgages, savings goals, and retirement
+projections.
+
+It's model of dealing with planning (budgets, projections, etc.) takes some
+cues from envelope/jar budgeting but also uses a more unique future view based
+on projected transactions. I think this provides a far more realistic view of
+a cash flow style budget. It's a model of budgeting that would be challenging
+to maintain on paper, but here the computer is doing most of the heavy lifting
+after describing your financial life.
 
 - **One book (the data), multiple interfaces.** GTK4 is the desktop interface
-  (Linux and Windows). A browser interface, which works on a phone, can use the
+  (Linux, Windows, and MacOS). A browser interface, which works on a phone, can use the
   same book. A small command line is able to start both and does the work that
   needs no window, such as backup and import. A book server lets the desktop
   and the browser share one book, ideally behind a TLS reverse proxy. Family
@@ -78,7 +88,9 @@ A flexible spending account is a complicated thing to model. The money sits in
 a custodial account, but what you can actually spend depends on the plan year,
 the election, the run-out period, and which of your healthcare bills have been
 claimed and paid. A bank-style balance answers none of those questions, so
-BreadSched keeps the benefit separate from the ledger balance.
+BreadSched keeps the benefit separate from the ledger balance. I find it
+extremely helpful in managing the complexity of provider/insurance/FSA which
+are all independent, but related.
 
 - **Funding years.** Each FSA has funding years with election and run-out
   dates. A year can also record the plan's carryover limit, its grace period,
@@ -101,12 +113,7 @@ BreadSched keeps the benefit separate from the ledger balance.
 
 ## What's New Since the End of November {#whats-new}
 
-There have been ten beta releases since I last updated this article, ending with
-2026.12.30.0. These are the changes I think matter most. The
-[changelog](https://github.com/hdholm/BreadSched/blob/main/CHANGELOG.md) has
-the rest.
-
-**New in 2026.12.30.0:**
+The latest beta is 2026.12.30.0 and includes a lot new.
 
 - **What is free to spend.** The Dashboard now opens with one bar that divides
   today's cash into what is free, what is needed soon, what is kept for goals,
@@ -124,9 +131,6 @@ the rest.
 - **Projections that explain themselves.** The Projection marks what changes your
   course, such as a loan being paid off or an account running out, and the net
   worth history shows why it moved.
-
-**From the other December releases:**
-
 - **A setup guide.** It asks about your home, household, work, and banks, then
   proposes accounts and a beginning plan. Nothing is written until you approve
   it, and one Undo takes it all back. Its paycheck withholding is built around US
@@ -137,22 +141,6 @@ the rest.
   a place for, and lists what it does not.
 - **Reconciling investments.** A fund now reconciles by its shares, as the
   brokerage statement lists them, and not by what they cost.
-
-### If You Are Upgrading
-
-2026.12.30.0 changes the book format. The first time it opens a book for writing,
-it makes a verified backup beside the book and then upgrades it. Earlier versions
-cannot open the upgraded book, so if you use a book from more than one computer,
-upgrade all of them.
-
-Some figures will also look different, because they were wrong or incomplete before:
-
-- **Months covered** and the **emergency target** now count estimates and
-  spending on cards you pay in full. Expect fewer months than before.
-- **Cash after a loan is paid off** is higher, because the Plan and Projection
-  used to keep taking the payment.
-- **The Plan's lowest and ending cash** now start from today's cash, not from the
-  first day of the plan.
 
 ## Current State
 
