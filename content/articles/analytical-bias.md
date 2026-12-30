@@ -1,7 +1,7 @@
 +++
 date = '2026-12-11T14:55:00-05:00'
 lastmod = '2026-12-11T13:02:00-05:00'
-title = 'Your Mind Plays Favorites: A Field Guide to Analytical Bias'
+title = 'Your Mind Plays Favorites: Recognizing Analytical Bias'
 description = 'Nine common biases that lead careful thinkers astray, with a real example and a practical habit for each.'
 categories = ['culture']
 tags = ['critical-thinking', 'cognitive-bias']
