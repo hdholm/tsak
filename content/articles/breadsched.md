@@ -1,11 +1,14 @@
 +++
 date = '2026-09-08T15:32:15-04:00'
-lastmod = '2026-11-30T08:22:08-04:00'
+lastmod = '2026-12-30T01:49:16-05:00'
 title = 'BreadSched'
 description = 'A household cash-flow, budgeting, and projection tool, written in Python, that can import GnuCash data and track FSA claims.'
 categories = ['tech']
 tags = ['finance', 'software']
 +++
+
+*Updated for BreadSched 2026.12.30.0. If you have read this before, skip to
+[what is new since the end of November](#whats-new).*
 
 ## GnuCash is Great for Many Things
 
@@ -39,8 +42,8 @@ my specific desires in a financial application. My initial requirements were:
 
 BreadSched has grown well past those first requirements, but I have tried to
 keep it layered so that you can use only as much of it as you want. You can
-start by keeping your bank and credit card accounts straight, importing the
-history you already have. Then you can see the cash you will have each day
+start by answering a few questions in the setup guide, or by keeping your bank
+and credit card accounts straight and importing the history you already have. Then you can see the cash you will have each day
 ahead, based on the scheduled transactions you know are coming. Then budget
 with jars, learn where the money goes from charted reports, and finally plan
 years ahead with mortgages, savings goals, and retirement projections.
@@ -53,13 +56,21 @@ years ahead with mortgages, savings goals, and retirement projections.
   members can each sign in with their own role.
 - **Cash flow and projections.** Scheduled transactions and scheduled
   estimates drive day-by-day cash projections, and saved scenarios allow
-  changing projection assumptions and comparing the results.
+  changing projection assumptions and comparing the results. The Dashboard
+  starts with how much of today's cash is free to spend.
+- **Savings goals.** Money can be set aside for something specific, such as a
+  roof, and then spent from that goal when the bill comes.
+- **GnuCash, in both directions.** A GnuCash book can be imported again whenever
+  you like, changes can be written back to it after a preview, and a whole book
+  can be exported as a new GnuCash book if you decide to leave.
 - **Flexible spending accounts.** This allows tracking medical expenses through
   EOB and FSA reimbursement. This is an important feature that usually
   winds up tracked in hard-to-maintain spreadsheets (more below).
 - **Plain old safety.** Books are SQLite files. A verified backup is made
   before any upgrade changes a book, and Verify, Backup and Restore are in the
   application.
+
+{{< staticfig framed="true" src="images/breadsched-dashboard.webp" title="The Dashboard in the browser, showing the made-up sample book." alt="The BreadSched Dashboard: a bar showing how much cash is free to spend, cards for net worth, emergency target, monthly needs and months covered, and a line chart of cash over the next 30 days with pay, rent and groceries marked" >}}
 
 ### FSA Claims
 
@@ -84,13 +95,70 @@ BreadSched keeps the benefit separate from the ledger balance.
   shared between them, and a rejected attempt can be recorded.
 - **The FSA Dashboard.** It shows each year's election, what was carried in and
   carried over, and the claims that still need attention, and it proposes links
-  between claims and statement lines.
+  between claims and statement lines. It also lists FSA money that was used but
+  is not on any claim, and flags a claim where the provider was paid more than
+  the EOB says you owe, so you can ask for the refund.
+
+## What's New Since the End of November {#whats-new}
+
+There have been ten beta releases since I last updated this article, ending with
+2026.12.30.0. These are the changes I think matter most. The
+[changelog](https://github.com/hdholm/BreadSched/blob/main/CHANGELOG.md) has
+the rest.
+
+**New in 2026.12.30.0:**
+
+- **What is free to spend.** The Dashboard now opens with one bar that divides
+  today's cash into what is free, what is needed soon, what is kept for goals,
+  and the reserve. The cash-flow chart under it names the largest bills and the
+  next pay.
+- **Estimates spread over the months they cover.** An estimate of $300 every
+  three months now shows in the Plan as $100 a month, instead of $300 in one
+  month and nothing in the next two. A new "Expected" view shows what has been
+  spent plus what is still to come. The Plan also has a chart of your cash.
+- **Spending from a savings goal.** Matching a payment to a goal takes it out of
+  that goal's jar, so the same purchase is not counted twice.
+- **Things that lose value.** A car or household goods can be given a yearly
+  percentage to lose, and net worth and the projections use what is left. The
+  register still shows what you paid.
+- **Projections that explain themselves.** The Projection marks what changes your
+  course, such as a loan being paid off or an account running out, and the net
+  worth history shows why it moved.
+
+**From the other December releases:**
+
+- **A setup guide.** It asks about your home, household, work, and banks, then
+  proposes accounts and a beginning plan. Nothing is written until you approve
+  it, and one Undo takes it all back. Its paycheck withholding is built around US
+  taxes for now.
+- **Find and replace.** It works across one register or all of them, and lists
+  every change before making any.
+- **A way out.** The export to a new GnuCash book carries everything GnuCash has
+  a place for, and lists what it does not.
+- **Reconciling investments.** A fund now reconciles by its shares, as the
+  brokerage statement lists them, and not by what they cost.
+
+### If You Are Upgrading
+
+2026.12.30.0 changes the book format. The first time it opens a book for writing,
+it makes a verified backup beside the book and then upgrades it. Earlier versions
+cannot open the upgraded book, so if you use a book from more than one computer,
+upgrade all of them.
+
+Some figures will also look different, because they were wrong or incomplete before:
+
+- **Months covered** and the **emergency target** now count estimates and
+  spending on cards you pay in full. Expect fewer months than before.
+- **Cash after a loan is paid off** is higher, because the Plan and Projection
+  used to keep taking the payment.
+- **The Plan's lowest and ending cash** now start from today's cash, not from the
+  first day of the plan.
 
 ## Current State
 
-BreadSched is now about 117,000 lines of Python, about 8,700 lines of JavaScript,
-and roughly 81,000 lines of tests (over 3,000 test functions). It is now in
-"beta" and should be generally useful. I use it routinely, in parallel with
+BreadSched is now about 128,000 lines of Python, about 9,800 lines of JavaScript,
+and roughly 89,000 lines of tests (over 3,400 test functions). It is still in
+"beta" but should be generally useful. I use it routinely, in parallel with
 GnuCash for the moment. I expect soon I won't feel the need for GnuCash as
 a fallback. BreadSched is still new, so it's important to keep independent
 backups and read each release's notes. A book written by one release should
@@ -101,7 +169,9 @@ Releases are published on the [GitHub repo](https://github.com/hdholm/BreadSched
 as a Python wheel and source archive, a per-user Windows installer, a Linux
 Flatpak, Debian/Ubuntu and Fedora packages, and checksums for all of them.
 The Windows installer is not code-signed yet (that is on the roadmap), so read
-the release notes and check the checksums before installing. I would
+the release notes and
+[check your download](https://github.com/hdholm/BreadSched/blob/main/src/breadsched/USER_GUIDE.md#check-a-download)
+before installing. I would
 still recommend it mostly to people with a little bit of technical skill, but
 feedback at this point is very much welcome.
 
