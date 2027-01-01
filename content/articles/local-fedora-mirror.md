@@ -1,6 +1,6 @@
 +++
 date = '2026-09-06T01:50:01-04:00'
-lastmod = '2026-11-29T07:03:00-04:00'
+lastmod = '2026-12-31T22:00:00-05:00'
 title = 'Local Fedora Mirror'                                      
 description = 'Building a lightweight local mirror of Fedora repositories with dnf reposync, createrepo_c and nginx.'
 categories = ['tech']
@@ -9,17 +9,19 @@ tags = ['software','Fedora']
 If you maintain more than a few Fedora systems, having each machine download
 the same updates through your internet connection can waste time and bandwidth.
 A local repository mirror lets you download those packages once to your network
-and reuse them. It can also serve any locally produced packages to your systems,
-although that is not implemented in the script below.
+and reuse them. It can also serve your own locally produced packages to your
+systems.
 
 ## Planning
 
 This script is a deliberately simple setup, not the Fedora MirrorManager 
 [Mirror Management System](https://fedoraproject.org/wiki/Infrastructure/Mirroring)
 which may be more appropriate depending on what you are doing. This script can
-be hosted on a physical or virtual server. Mirroring the actively updated
-repositories can take upwards of 550 GiB as configured below, so it is probably
-worth giving it its own drive. Whether that is part of the root filesystem or a
+be hosted on a physical or virtual server, and the architectures and releases it
+mirrors do not have to match that server's own. Mirroring the actively updated
+repositories for x86_64 can take upwards of 550 GiB with the default settings
+below, and adding aarch64 takes roughly another 240 GiB, so it is probably worth
+giving it its own drive. Whether that is part of the root filesystem or a
 dedicated mount, the script and steps below assume that storage is at
 `/opt/mirror`.
 
@@ -28,26 +30,32 @@ After setup, the routine operations can run from a non-root account. I call it
 
 Specifically:
 
-- It mirrors x86_64 and combines it with the i686 and noarch packages. To
-  mirror another architecture, change `x86_64` to that architecture and drop
-  `i686`. That may duplicate every noarch RPM in each architecture's tree.
-- It does not do the full hard-linking that the officially supported mirror
-  tools do. In exchange, it needs no coordination with mirror hosts and uses
+- It mirrors whichever architectures you list, by default just that of the
+  mirror server. The x86_64 tree includes the i686 packages, as Fedora's own
+  does, and every tree includes the noarch packages.
+- Each noarch RPM in Fedora's repositories is the same file for every
+  architecture, so the script downloads it once and hard-links it into the other
+  architectures' trees. All of the trees must be on one filesystem for that to
+  work; otherwise each tree downloads its own copy. For three releases of x86_64
+  and aarch64, this saves about 200 GiB of both storage and downloading.
+- Beyond that, it does not do the full hard-linking that the officially
+  supported mirror tools do. In exchange, it needs no coordination with mirror hosts and uses
   [dnf reposync](https://dnf5.readthedocs.io/en/latest/dnf5_plugins/reposync.8.html)
   and dnf's built-in mirror selection to fetch from an appropriate upstream
   mirror. The reposync documentation describes architecture selection, destination
   paths, deletion of packages removed upstream, and metadata downloading.
-- It assumes the mirror server itself runs the most recent desired Fedora
-  release. It does *not* currently mirror Rawhide or testing.
-- It keeps the release running on the server (assumed to be the current release
-  of Fedora) and the two previous releases.  Since Fedora only supports the
-  current release and the previous release with updates this should be
-  sufficient for an update server.
+- By default it keeps the Fedora release running on the server and the two
+  previous releases, so upgrading the server moves the mirror to the new release.
+  Since Fedora only supports the current release and the previous release with
+  updates, this should be sufficient for an update server. You can instead set
+  the newest release, and the number to keep, yourself.
+- It can publish a directory of your own packages as an additional repository.
+- It does *not* currently mirror Rawhide or testing.
 - With `--download-metadata`, reposync can retain upstream repository
   metadata instead of rebuilding it with `createrepo_c`. Do not combine that
   approach with `--newest-only` without accounting for metadata that still
   refers to omitted older packages. Additionally we don't use that in this
-  script because we combine the x86_64, i686, and noarch repos.
+  script because we keep only the newest version of each package.
 
 You can serve the mirror securely by configuring nginx for TLS with a
 certificate from [Let's Encrypt](https://letsencrypt.org/), issued by any
@@ -62,7 +70,8 @@ sudo dnf install dnf5-plugins nginx createrepo_c
 # by changing the root directive to /opt/mirror
 sudo vi /etc/nginx/nginx.conf
 
-sudo mkdir /opt/mirror/x86_64/
+# one directory for an architecture you will mirror; the script creates the rest
+sudo mkdir -p /opt/mirror/x86_64/
 
 # assuming you have SELinux enabled
 sudo semanage fcontext -a -t httpd_sys_content_t "/opt/mirror(/.*)?"
@@ -73,101 +82,127 @@ The `semanage fcontext` rule labels the mirror so SELinux lets nginx read it
 (see Red Hat's guide to
 [Setting up nginx](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/html/deploying_web_servers_and_reverse_proxies/setting-up-and-configuring-nginx) which talks about configuring the contexts),
 and `restorecon` applies the label to files already in place. The mirror
-directory must exist before the script runs.
+directory, with at least one architecture directory in it, must exist before the
+script runs. The script refuses to start without one, so that a drive that failed
+to mount does not result in filling the root filesystem.
 
 ## The mirror script
 
-Save this as `mirror.sh`. Replace `dl.example.com` in the dl_host variable with
-the hostname your clients will use to reach the mirror.
+The script is in the
+[DNFLocalMirror](https://github.com/hdholm/DNFLocalMirror) repository. As the
+user that will run the mirror:
 
 ```sh
-#! /bin/bash
+git clone https://github.com/hdholm/DNFLocalMirror.git ~/DNFLocalMirror
+cd ~/DNFLocalMirror
+cp mirror.conf.example mirror.conf
+vi mirror.conf
+```
 
-# release_number is set to VERSION_ID from /etc/os-release; uncomment this to set
-# release_number manually to not have it float with the version of the mirror server
-#release_number=44
-mirror_root=/opt/mirror
+The only setting you must change in `mirror.conf` is `dl_host`, the hostname your
+clients will use to reach the mirror. With nothing else set, the script mirrors
+the server's own architecture and release. To mirror others, list them:
+
+```sh
 dl_host=dl.example.com
 
-# Kernel-managed lock: released when the process exits, including on errors.
-exec 9>"$mirror_root/.sync.lock"
-flock -n 9 || {
-    echo 'Another mirror synchronization is running.' >&2
-    exit 1
-}
-# Use the Fedora release of the mirror host itself (release_number in /etc/os-release).
-# To move the mirror to a new release, just upgrade the mirror host.
+# Any of x86_64, aarch64, ppc64le and s390x
+arches=(x86_64 aarch64)
 
-source /etc/os-release
-if [[ ! $release_number =~ ^[0-9]+$ ]]; then
-    if [[ $VERSION_ID =~ ^[0-9]+$ ]]; then
-        release_number=${VERSION_ID}
-    else
-        echo "[ERROR] Cannot determine a numeric Fedora release."
-        exit
-    fi
-fi
-if [[ ! -d ${mirror_root}/x86_64/ ]]; then
-    # make sure the device is mounted if we have it on a separate drive
-    /bin/mount ${mirror_root} > /dev/null 2>&1
-    if [[ ! -d ${mirror_root}/x86_64/ ]]; then
-        echo "[ERROR] Mirror directories don't exist - maybe failed mount."
-        exit
-    fi
-fi
+# Releases 44 and 43, whatever this server runs
+release_number=44
+releases_kept=2
 
-# Needed ONCE after each release. If the -3 version exists, a new version must
-# have been installed. Remove the -3 version, create the directory for the new
-# version, and populate its primary fedora repo.
-if [ -d ${mirror_root}/x86_64/"$((release_number - 3))" ]; then
-    echo "[INFO] Removing ${mirror_root}/x86_64/$((release_number - 3))"
-    rm -rf ${mirror_root}/x86_64/"$((release_number - 3))"
-fi
+# Repositories to mirror in addition to "fedora" itself ...
+repos=(updates google-chrome fedora-cisco-openh264)
+# ... and a different list for one architecture
+arch_repos[aarch64]="updates fedora-cisco-openh264"
 
-# Mirror updates for the current and two previous releases. The "fedora" repo
-# itself should not change after its initial download so if it exists we don't
-# need to refresh; if it doesn't we need to create that version directory.
-for working_release in "$release_number" "$((release_number - 1))" "$((release_number - 2))"
-do
-    if [ ! -d ${mirror_root}/x86_64/"$working_release" ]; then
-        echo "[INFO] Creating and populating ${mirror_root}/x86_64/$working_release"
-        mkdir ${mirror_root}/x86_64/"$working_release"
-        cd ${mirror_root}/x86_64/"$working_release"/
-        dnf5 --releasever="$working_release" --refresh reposync --download-metadata \
-            --remote-time -a x86_64 -a noarch -a i686 --repoid=fedora
-        rm ${mirror_root}/x86_64/"$working_release"/fedora/metalink.xml
-    else
-        cd ${mirror_root}/x86_64/"$working_release"/
-    fi
-    dnf5 --refresh --releasever="$working_release" reposync -n --delete \
-        --remote-time -a x86_64 -a noarch -a i686 \
-        --repoid=updates,google-chrome,fedora-cisco-openh264 2>&1 \
-        | grep -Ev "Already downloaded|100% \|   0.0   B/s \|   0.0   B \|  00m00s"
-    echo "[INFO] Updating Updates $working_release metadata"
-    createrepo_c --update -q \
-        -u https://"$dl_host"/x86_64/"$working_release"/updates/ \
-        updates/
-    echo "[INFO] Updating google-chrome $working_release metadata"
-    createrepo_c --update -q \
-        -u https://"$dl_host"/x86_64/"$working_release"/google-chrome/ \
-        google-chrome/
-    echo "[INFO] Updating fedora-cisco-openh264 $working_release metadata"
-    createrepo_c --update -q \
-        -u https://"$dl_host"/x86_64/"$working_release"/fedora-cisco-openh264/ \
-        fedora-cisco-openh264/
-done
+# Your own packages, if you have any
+local_packages=/opt/mirror/local-packages
 ```
 
 Notes on the script:
 
+- **Other architectures.** Listing an architecture with reposync's `-a` option is
+  not enough, because that only filters the packages within a repository. Each
+  Fedora architecture is a separate repository, chosen by `$basearch` in its URL.
+  The script passes dnf's `--forcearch` option, which changes `$basearch`, and
+  `--releasever`, which does the same for the release. Nothing from the other
+  architecture is executed, so no emulation is needed.
+- **noarch packages.** Before syncing a repository, the script asks dnf which
+  noarch packages it contains and hard-links any that another architecture's tree
+  already has. Reposync then checks them against the upstream checksums and
+  downloads only the rest. Removing an outdated package from one tree leaves the
+  other trees' links alone.
+- **Be careful which repositories share noarch packages.** Reposync replaces a
+  file whose checksum is wrong by writing over it in place, which changes every
+  hard link to it. That is harmless when the file really is the same everywhere,
+  as in Fedora's own repositories. Repositories such as
+  [Copr](https://copr.fedorainfracloud.org/) can build a noarch package separately
+  for each architecture, giving different files the same name, and linking those
+  would have each architecture break the other's copy. Only the repositories in
+  `shared_noarch_repos` (by default `fedora` and `updates`) are linked.
+- **Unreachable repositories.** Fedora sets `skip_if_unavailable` for third-party
+  repositories. With that set, reposync treats a repository it cannot reach as an
+  empty one, and `--delete` then removes your whole copy of it. The script turns
+  the setting off, so an outage is reported and the packages are kept. *If you
+  use the earlier version of this script, which did not do this, it is worth
+  updating.*
+- **Old releases.** Releases older than the oldest you keep are deleted, but only
+  after checking that upstream has the newest one, so that a mistyped
+  `release_number` does not remove everything. Removing an architecture from the
+  list stops updating its directory but does not delete it.
 - The `-u` option to `createrepo_c` records in the metadata the URL your
   clients will use. See the
   [createrepo_c documentation](https://github.com/rpm-software-management/createrepo_c)
   for the other options.
-- The `google-chrome` and `fedora-cisco-openh264` repositories must already be
-  configured on the mirror host. Drop them from the script if you do not use
-  them. Fedora documents the Cisco repository in its
+- The repositories you list must already be configured on the mirror host, and
+  one that does not run Fedora needs Fedora's repository definitions added and
+  `release_number` set. Drop `google-chrome` and `fedora-cisco-openh264` if you do
+  not use them. Fedora documents the Cisco repository in its
   [OpenH264 guide](https://docs.fedoraproject.org/en-US/quick-docs/openh264/).
+
+If you already have a mirror from the earlier version of this script, you can
+point the new one at it. The first run rechecks the `fedora` repository of each
+release without downloading it again, and a newly added architecture links its
+noarch packages from the existing tree.
+
+### Google Chrome on aarch64
+
+Google publishes Chrome for aarch64 as well, but the `google-chrome` repository
+definition that Fedora provides has x86_64 written into its URL. To mirror Chrome
+for aarch64, leave `google-chrome` in that architecture's list and correct the
+URL on the mirror host:
+
+```sh
+sudo dnf config-manager setopt google-chrome.baseurl='https://dl.google.com/linux/chrome/rpm/stable/$basearch'
+```
+
+### Local packages
+
+To serve your own packages as well, set `local_packages` to a directory and put
+the RPMs in it. The script publishes them as a repository named `local` next to
+the Fedora ones:
+
+- Each package goes to the architectures it was built for, and noarch packages go
+  to all of them. The architecture is read from the package itself.
+- Packages are published for every release you mirror. If a package is only for
+  one release, as anything built against that release's libraries usually is, put
+  it in a subdirectory named for the release, such as
+  `/opt/mirror/local-packages/44/`.
+- Other subdirectories are searched too, so the directory can have the layout that
+  `rpmbuild` produces. Source packages are ignored.
+- The directory stays yours: the script only reads it, and the user running the
+  script needs permission to do so. Packages you add, replace or remove there are
+  added, replaced or removed in the mirror on the next run. A package that is
+  incomplete, perhaps because it is still being copied, is reported and skipped
+  until a later run.
+
+The packages are copied into the mirror rather than linked from your directory. A
+hard link would share the original's permissions and SELinux label, and a package
+built in a home directory has a label that nginx is not allowed to read. The
+copies are then hard-linked between the mirror's own trees.
 
 ## Scheduling
 
@@ -181,7 +216,7 @@ sudo EDITOR=vi crontab -e -u muser
 ```sh
 SHELL = /bin/bash
 
-47 */3 * * * /home/muser/mirror.sh
+47 */3 * * * /home/muser/DNFLocalMirror/mirror.sh
 ```
 
 That runs the script at 47 minutes past the hour, every three hours. The odd
@@ -197,7 +232,10 @@ directly, it is better to use
 [`config-manager`](https://dnf5.readthedocs.io/en/latest/dnf5_plugins/config-manager.8.html)
 to change the location of the repositories.  Assuming the
 repositories used are as in the example above, the following should be
-run on each system that is intended to use the mirror.
+run on each system that is intended to use the mirror. Each system fills in
+`$basearch` and `$releasever` itself, so the commands are the same on every
+architecture. Skip any repository you do not mirror for that system's
+architecture.
 ```sh                                                                           
 sudo dnf config-manager setopt updates.baseurl='https://dl.example.com/$basearch/$releasever/updates/'
 sudo dnf config-manager setopt updates.metalink=                                
@@ -209,3 +247,14 @@ sudo dnf config-manager setopt google-chrome.baseurl='https://dl.example.com/$ba
 sudo dnf config-manager setopt google-chrome.metalink= 
 ```                                                                             
 
+If you publish local packages, also add that repository to each system:
+```sh
+sudo dnf config-manager addrepo --id=local --set=name='Local packages' \
+    --set=baseurl='https://dl.example.com/$basearch/$releasever/local/' \
+    --set=gpgcheck=1 --set=gpgkey='https://dl.example.com/RPM-GPG-KEY-local'
+```
+
+That expects the packages to be signed, using `rpmsign --addsign`, and your public
+key to be saved as `/opt/mirror/RPM-GPG-KEY-local`. For unsigned packages, use
+`--set=gpgcheck=0` and omit the `gpgkey` setting; the systems will then trust
+whatever the mirror serves from that repository.
