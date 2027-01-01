@@ -254,7 +254,31 @@ sudo dnf config-manager addrepo --id=local --set=name='Local packages' \
     --set=gpgcheck=1 --set=gpgkey='https://dl.example.com/RPM-GPG-KEY-local'
 ```
 
-That expects the packages to be signed, using `rpmsign --addsign`, and your public
-key to be saved as `/opt/mirror/RPM-GPG-KEY-local`. For unsigned packages, use
-`--set=gpgcheck=0` and omit the `gpgkey` setting; the systems will then trust
-whatever the mirror serves from that repository.
+That expects the packages to be signed, and your public key to be on the mirror.
+If you do not already have a signing key, create one on the system where you
+build the packages, and tell `rpmsign` to use it:
+```sh
+sudo dnf install rpm-sign gnupg2
+gpg --quick-generate-key 'Local Packages <packages@example.com>' rsa4096 sign 2y
+echo '%_gpg_name packages@example.com' >> ~/.rpmmacros
+```
+
+The `2y` makes the key expire after two years. Before then, extend it with
+`gpg --quick-set-expire <fingerprint> 2y` and export the public key again as below;
+systems that have already accepted the key will need the updated copy.
+
+Save the public key where the mirror serves it as `/opt/mirror/RPM-GPG-KEY-local`:
+```sh
+gpg --export --armor packages@example.com > RPM-GPG-KEY-local
+```
+
+Then sign each package before putting it in the local package directory:
+```sh
+rpmsign --addsign mypackage-1.0-1.noarch.rpm
+```
+
+The first time a system installs one of the packages, dnf asks you to accept the
+key. It refuses any package from that repository that is not signed. If you would
+rather not sign your packages, use `--set=gpgcheck=0` and omit the `gpgkey`
+setting; the systems will then trust whatever the mirror serves from that
+repository.
