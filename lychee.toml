@@ -34,3 +34,7 @@ exclude = [
   '^https://www\.canada\.ca/',
 ]
 include_fragments = "anchor-only"
+# Check a link to a directory (/tsak/articles/foo/) against its index.html, as the web
+# server does. Without this, lychee only checks that the directory exists, and reports
+# every link to an anchor in one (/tsak/articles/foo/#bar) as a missing fragment.
+index_files = ["index.html"]
